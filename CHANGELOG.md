@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 (16 Dec 2026)
+
+The re-check.
+- Police preset results re-checked after the fixes: 298 answers now (30 more street copies), 257 work, 8 work with a
+  known issue, 5 changed again and waiting for a look, 2 not right yet, 26 taken out.
+- `police-presets-in-sixm`: `verdict` is the latest answer; new statuses "not right yet" and "re-checked after a fix:
+  still not right"; the write-up has a section on what the re-check found.
+
 ## 1.0.0 (16 Dec 2026)
 
 First release.

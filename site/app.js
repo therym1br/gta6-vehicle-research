@@ -106,7 +106,7 @@ function draw(words) {
   $("more").hidden = last.length <= shown;
 }
 
-const statusClass = (s) => (/^works/.test(s) ? "st-works" : /^fixed/.test(s) ? "st-fixed" : /taken out/.test(s) ? "st-out" : "");
+const statusClass = (s) => (/^works/.test(s) ? "st-works" : /^fixed/.test(s) ? "st-fixed" : /taken out|not right/.test(s) ? "st-out" : "");
 const code = (h) => (h ? `<code class="h" title="Click to copy">${esc(h)}</code>` : "");
 
 async function details(el, r) {

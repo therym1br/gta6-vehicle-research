@@ -20,7 +20,7 @@ By **Rym1br**. Free to use under the [MIT licence](LICENSE): keep the copyright 
 | [`data/paint.json`](data/paint.json) | How paint works: the 4 paint layers, their slots, 12 colours with each layer's code. |
 | [`data/condition.json`](data/condition.json) | Wear slots, the "clean" parts, each model's clean/used/worn/tarnished/rusty parts. |
 | [`data/street-copies.json`](data/street-copies.json) | 42 real police, sheriff, fire, EMS and taxi vehicles copied off the street: every part (5,901). Also as [`street-copies-parts.csv`](data/street-copies-parts.csv). |
-| [`data/police-presets-in-sixm.json`](data/police-presets-in-sixm.json) | 268 in-game test results: the game's police presets in 21 departments, what worked, what didn't and why. Also as [`.csv`](data/police-presets-in-sixm.csv). |
+| [`data/police-presets-in-sixm.json`](data/police-presets-in-sixm.json) | 298 in-game test results, re-checked after fixing: the game's police presets in 22 departments, what worked, what didn't and why. Also as [`.csv`](data/police-presets-in-sixm.csv). |
 | [`data/departments.json`](data/departments.json) | The departments, as the game names them. |
 | [`findings/`](findings) | The write-ups: what we found and how. |
 

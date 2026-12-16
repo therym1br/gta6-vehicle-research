@@ -1,19 +1,19 @@
 department,vehicle,label,preset,model_hash,tested_as,verdict,status,notes
-Ambrosia Police,'98 Burrito,'98 Burrito,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Ambrosia Police,'98 Burrito,'98 Burrito,,,livery on a plain vehicle,yes,works,Repainted white.
 Ambrosia Police,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-Ambrosia Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Ambrosia Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
+Ambrosia Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Ambrosia Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
 Ambrosia Police,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Ambrosia Police,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Ambrosia Police,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Ambrosia Police,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,yes,works,
-Ambrosia Police,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,no,works,"Small changes from the others, kept on purpose."
+Ambrosia Police,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,yes,works,"Small changes from the others, kept on purpose."
 Ambrosia Police,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,works,
 Belville Police,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 Belville Police,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
-Belville Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check",Unmarked: an everyday colour each spawn.
-Belville Police,'98 Burrito,'98 Burrito,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Belville Police,Belville Crime Scene Response Burrito,Belville Crime Scene Response Burrito,,,copied street car,no,"fixed after the test, waiting for a re-check",Clean wear items fitted. Fixed: it came out rusty; it's clean now.
+Belville Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,Unmarked: an everyday colour each spawn.
+Belville Police,'98 Burrito,'98 Burrito,,,livery on a plain vehicle,yes,works,Repainted white.
+Belville Police,Belville Crime Scene Response Burrito,Belville Crime Scene Response Burrito,,,copied street car,yes,works,Clean wear items fitted. Fixed: it came out rusty; it's clean now.
 Belville Police,Belville Police '19 Buffalo,Belville Police '19 Buffalo,,,copied street car,yes,works,
 Belville Police,Gauntlet Hellfire,Police Gauntlet Hellfire (config 15),c41e78f9,1e4c5b339626c217,preset + department livery and lights,yes,works,
 Belville Police,Gauntlet Hellfire,Police Gauntlet Hellfire slicktop (config 14),d5df1c7e,1e4c5b339626c217,preset + department livery and lights,yes,works,
@@ -21,7 +21,8 @@ Belville Police,L20S,L20S,,,livery on a plain vehicle,yes,works,
 Belville Police,Landstalker XL,Police Landstalker XL (config 4),697ee79e,0969e976d376e60b,preset + department livery and lights,yes,works,
 City of Capri Police,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 City of Capri Police,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
-City of Capri Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,
+City of Capri Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",no,works,"Perfect; the bottom panel isn't police livery, a nice touch."
+City of Capri Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,yes,works,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
 City of Capri Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
 City of Capri Police,City of Capri Police '19 Buffalo,City of Capri Police '19 Buffalo,,,copied street car,yes,works,
 City of Capri Police,City of Capri Police Landstalker (ALPRs),City of Capri Police Landstalker (ALPRs),,,copied street car,yes,works,
@@ -29,7 +30,7 @@ City of Capri Police,City of Capri Police Landstalker XL,City of Capri Police La
 City of Capri Police,City of Capri Police Landstalker XL,City of Capri Police Landstalker XL,,,copied street car,yes,works,
 City of Capri Police,City of Capri Police Riot,City of Capri Police Riot,,,copied street car,yes,works,
 City of Capri Police,Gauntlet Hellfire,Police Gauntlet Hellfire (config 15),c41e78f9,1e4c5b339626c217,preset + department livery and lights,yes,works,
-City of Capri Police,Gauntlet Hellfire,Police Gauntlet Hellfire slicktop (config 14),d5df1c7e,1e4c5b339626c217,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Clean wear items fitted. The odd tyres may have been mud: it's cleaned now.
+City of Capri Police,Gauntlet Hellfire,Police Gauntlet Hellfire slicktop (config 14),d5df1c7e,1e4c5b339626c217,preset + department livery and lights,no,works,Clean wear items fitted. Clean now. The driver's side panel can come out another colour: the game does that on older models.
 City of Capri Police,Landstalker XL,Police Landstalker XL (config 4),697ee79e,0969e976d376e60b,the game's preset as it is,yes,works,
 City of Capri Police,Rhode,Rhode,,,livery on a plain vehicle,yes,works,
 City of Capri Police,Riot,Police Riot (config 3),40343996,0bb9fdefc4bde3db,preset + department livery and lights,yes,works,
@@ -41,97 +42,107 @@ City of Capri Police,Riot,Police Riot slicktop (config 5),53dee0eb,0bb9fdefc4bde
 City of Capri Police,Riot,Police Riot slicktop (config 6),51f4dd17,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",no,taken out,Taken out: One of many near-identical Capri Riots.
 City of Capri Police,Scorcher,Scorcher,,,livery on a plain vehicle,yes,works,
 City of Capri Police,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,
-Hamlet Police,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check",Unmarked: an everyday colour each spawn.
+Hamlet Police,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",yes,works,Unmarked: an everyday colour each spawn.
 Hamlet Police,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,the game's preset as it is,yes,works,
 Hamlet Police,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 Hamlet Police,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 Hamlet Police,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,yes,works,The driver's door can come out another colour: the game does that on older models.
-Kelly County Sheriff,Airgator,Airgator,,,livery on a plain vehicle,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
-Kelly County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Kelly County Sheriff,Como,Como,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. No lights: this model may have no light parts for it (all boats are like this).
-Kelly County Sheriff,Garda,Garda,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Kelly County Sheriff,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Kelly County Sheriff,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-Kelly County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Kelly County Sheriff,Rhode,Rhode,,,livery on a plain vehicle,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Kelly County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Kelly County Sheriff,Verus,Verus,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Key Lento Police,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,the game's preset as it is,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Key Lento Police,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Key Lento Police,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c16,the game's preset as it is,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Key Lento Police,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Key Lento Police,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Tested before its department colour was loaded; re-check pending. Small changes from the others, looks good."
-Key Lento Police,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Key Lento Police,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Key Lento Police,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Key Lento Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-Key Lento Police,Rhode,Rhode,,,livery on a plain vehicle,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
+Kelly County Sheriff,Airgator,Airgator,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Re-checked in its department's colour. Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
+Kelly County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,yes,works,Repainted green.
+Kelly County Sheriff,Como,Como,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this).
+Kelly County Sheriff,Garda,Garda,,,livery on a plain vehicle,yes,works,Repainted white.
+Kelly County Sheriff,Kelly County Sheriff Montagne,Kelly County Sheriff Montagne,,,copied street car,yes,works,
+Kelly County Sheriff,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Kelly County Sheriff,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Kelly County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,yes,works,Repainted green.
+Kelly County Sheriff,Rhode,Rhode,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour.
+Kelly County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,Repainted green.
+Kelly County Sheriff,Verus,Verus,,,livery on a plain vehicle,yes,works,Repainted green.
+Key Lento Police,Key Lento Police Lowline,Key Lento Police Lowline,,,copied street car,yes,works,
+Key Lento Police,Key Lento Police Montagne,Key Lento Police Montagne,,,copied street car,yes,works,
+Key Lento Police,Key Lento Police Montagne,Key Lento Police Montagne,,,copied street car,yes,works,
+Key Lento Police,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,the game's preset as it is,yes,works,Re-checked in its department's colour.
+Key Lento Police,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Key Lento Police,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c16,the game's preset as it is,yes,works,Re-checked in its department's colour.
+Key Lento Police,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Key Lento Police,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,yes,works,"Re-checked in its department's colour. Small changes from the others, looks good."
+Key Lento Police,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Key Lento Police,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Key Lento Police,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Key Lento Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. The lights work now. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Key Lento Police,Rhode,Rhode,,,livery on a plain vehicle,no,"works, with a known issue",Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this).
 Leonard County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-Leonard County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. The V light bar works well.
-Leonard County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Tested before its department colour was loaded; re-check pending. White here, kept as a different option. Has cases in the back: the game's own build."
+Leonard County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,works,Re-checked in its department's colour. The V light bar works well. Its trunk accessories come at random (one had a smoker): the game's own build.
+Leonard County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,"Re-checked in its department's colour. White here, kept as a different option. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
 Leonard County Sheriff,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
-Leonard County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Leonard County Sheriff,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,no,not right yet,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Re-checked in its department's colour. Re-check: the SHERIFF text runs over the car's own markings, which the other sheriff Blasts don't do."
+Leonard County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,yes,works,Repainted white.
 Leonard County Sheriff,Garda,Garda,,,livery on a plain vehicle,yes,works,
 Leonard County Sheriff,L20S,L20S,,,livery on a plain vehicle,yes,works,
-Leonard County Sheriff,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
-Leonard County Sheriff,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
-Leonard County Sheriff,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
-Leonard County Sheriff,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
-Leonard County Sheriff,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
-Leonard County Sheriff,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Leonard County Sheriff,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,the game's preset as it is,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. The right Montagne for this department.
-Leonard County Sheriff,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. All white: fine.
-Leonard County Sheriff,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-Leonard County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Leonard County Sheriff,Leonard County Sheriff Bison 1800,Leonard County Sheriff Bison 1800,,,copied street car,yes,works,
+Leonard County Sheriff,Leonard County Sheriff Blast,Leonard County Sheriff Blast,,,copied street car,yes,works,
+Leonard County Sheriff,Leonard County Sheriff Lowline,Leonard County Sheriff Lowline,,,copied street car,yes,works,
+Leonard County Sheriff,Leonard County Sheriff Montagne,Leonard County Sheriff Montagne,,,copied street car,yes,works,
+Leonard County Sheriff,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,preset + department livery and lights,no,works,"Repainted green, with the preset's own colour taken off first. The right green."
+Leonard County Sheriff,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,preset + department livery and lights,no,works,"Repainted green, with the preset's own colour taken off first. The right green."
+Leonard County Sheriff,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c16,preset + department livery and lights,no,works,"Repainted green, with the preset's own colour taken off first. The right green."
+Leonard County Sheriff,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,no,works,"Repainted green, with the preset's own colour taken off first. The right green."
+Leonard County Sheriff,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,yes,works,"Repainted green, with the preset's own colour taken off first."
+Leonard County Sheriff,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Leonard County Sheriff,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,the game's preset as it is,no,"fixed after the test, waiting for a re-check","Repainted green, with the preset's own colour taken off first."
+Leonard County Sheriff,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,no,works,Re-checked in its department's colour. In the department's green: right.
+Leonard County Sheriff,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Leonard County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,yes,works,Repainted white.
 Leonard County Sheriff,Rhode,Rhode,,,livery on a plain vehicle,yes,works,
-Leonard County Sheriff,Riot,Police Riot (config 3),40343996,0bb9fdefc4bde3db,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Leonard County Sheriff,Riot,Police Riot (config 4),2e6f160c,0bb9fdefc4bde3db,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Leonard County Sheriff,Riot,Police Riot (config 7),f988ac40,0bb9fdefc4bde3db,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
+Leonard County Sheriff,Riot,Police Riot (config 3),40343996,0bb9fdefc4bde3db,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Leonard County Sheriff,Riot,Police Riot (config 4),2e6f160c,0bb9fdefc4bde3db,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Leonard County Sheriff,Riot,Police Riot (config 7),f988ac40,0bb9fdefc4bde3db,preset + department livery and lights,yes,works,Re-checked in its department's colour.
 Leonard County Sheriff,Riot,Police Riot slicktop (config 1),2ad00ec2,0bb9fdefc4bde3db,preset + department livery and lights,no,taken out,Taken out: Riot slicktop (config 1) comes out invisible; config 2 is the working slicktop.
-Leonard County Sheriff,Riot,Police Riot slicktop (config 2),98a26a65,0bb9fdefc4bde3db,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
+Leonard County Sheriff,Riot,Police Riot slicktop (config 2),98a26a65,0bb9fdefc4bde3db,preset + department livery and lights,yes,works,Re-checked in its department's colour.
 Leonard County Sheriff,Riot,Police Riot slicktop (config 5),53dee0eb,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",no,taken out,"Taken out: A Vice-Dale SRT unit, not Leonard's."
 Leonard County Sheriff,Riot,Police Riot slicktop (config 6),51f4dd17,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",no,taken out,"Taken out: A Vice-Dale SRT unit, not Leonard's."
-Leonard County Sheriff,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,the game's preset as it is,no,"fixed after the test, waiting for a re-check","Tested before its department colour was loaded; re-check pending. Green, looks great."
-Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
-Leonard County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
-Leonard County Sheriff,Verus,Verus,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted green.
+Leonard County Sheriff,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,no,not right yet,"Repainted green. Re-check: a pearlescent red still shows through the green, and it has no lights. No lights: this model may have no light parts for it (all boats are like this)."
+Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first."
+Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,the game's preset as it is,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first."
+Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first."
+Leonard County Sheriff,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,yes,works,"Repainted black, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
+Leonard County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,Repainted green.
+Leonard County Sheriff,Verus,Verus,,,livery on a plain vehicle,no,"works, with a known issue",Repainted green. Looks good. No lights: this model may have no light parts for it (all boats are like this).
 Leonida Highway Patrol,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 Leonida Highway Patrol,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
 Leonida Highway Patrol,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,
-Leonida Highway Patrol,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first. Gloss black asked for: black is set. The finish can't be set yet: no part we know chooses gloss, satin or matte."
+Leonida Highway Patrol,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"works, with a known issue","Repainted black, with the preset's own colour taken off first. Black, but still matte, not gloss. The finish can't be set yet: no part we know chooses gloss, satin or matte."
 Leonida Highway Patrol,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
 Leonida Highway Patrol,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
-Leonida Highway Patrol,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-Leonida Highway Patrol,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this).
-Lummox County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,the game's preset as it is,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Lummox County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. The V light bar works great.
-Lummox County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. White is right here. Has cases in the back: the game's own build.
-Lummox County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black.
-Lummox County Sheriff,Como,Como,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black. No lights: this model may have no light parts for it (all boats are like this).
-Lummox County Sheriff,Garda,Garda,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. The grey is kept.
+Leonida Highway Patrol,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Leonida Highway Patrol,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,No lights: this model may have no light parts for it (all boats are like this).
+Lummox County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,the game's preset as it is,no,"works, with a known issue","Re-checked in its department's colour. Comes out matte, not gloss. The finish can't be set yet: no part we know chooses gloss, satin or matte."
+Lummox County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"works, with a known issue","Re-checked in its department's colour. The V light bar works great; it comes out matte. The finish can't be set yet: no part we know chooses gloss, satin or matte."
+Lummox County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,"Re-checked in its department's colour. White is right here, for this model only. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
+Lummox County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,yes,works,Repainted black.
+Lummox County Sheriff,Como,Como,,,livery on a plain vehicle,yes,works,Repainted black. No lights: this model may have no light parts for it (all boats are like this).
+Lummox County Sheriff,Garda,Garda,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour. The grey is kept.
 Lummox County Sheriff,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",yes,works,
-Lummox County Sheriff,Lurepredator,Lurepredator,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. No lights: this model may have no light parts for it (all boats are like this).
-Lummox County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black.
-Lummox County Sheriff,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black.
-Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first."
-Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first."
-Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,the game's preset as it is,no,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. The odd side panel is the game's own. The driver's door can come out another colour: the game does that on older models.
-Lummox County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black.
-Mariana County Sheriff,Airgator,Airgator,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Lummox County Sheriff,Lummox County Sheriff Bison 1800,Lummox County Sheriff Bison 1800,,,copied street car,yes,works,
+Lummox County Sheriff,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this).
+Lummox County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,yes,works,Repainted black.
+Lummox County Sheriff,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,Repainted black.
+Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
+Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,works,"Repainted black, with the preset's own colour taken off first."
+Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Lummox County Sheriff,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,the game's preset as it is,yes,works,Re-checked in its department's colour. The odd side panel is the game's own. The driver's door can come out another colour: the game does that on older models.
+Lummox County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,Repainted black.
+Mariana County Sheriff,Airgator,Airgator,,,livery on a plain vehicle,yes,works,Repainted white.
 Mariana County Sheriff,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-Mariana County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Mariana County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
-Mariana County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Mariana County Sheriff,Garda,Garda,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Mariana County Sheriff,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Mariana County Sheriff,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
+Mariana County Sheriff,Buzzard,Buzzard,,,livery on a plain vehicle,yes,works,Repainted white.
+Mariana County Sheriff,Garda,Garda,,,livery on a plain vehicle,yes,works,Repainted white.
 Mariana County Sheriff,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",yes,works,
 Mariana County Sheriff,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Mariana County Sheriff,Lowline,Police Lowline (config 3),2de8a463,e72c86983fef4c16,the game's preset as it is,yes,works,
@@ -139,8 +150,8 @@ Mariana County Sheriff,Lowline,Police Lowline (config 5),365cb54f,e72c86983fef4c
 Mariana County Sheriff,Lowline,Police Lowline (config 7),e2cb8e2a,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Mariana County Sheriff,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + department livery and lights,yes,works,
 Mariana County Sheriff,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,works,
-Mariana County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Mariana County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Mariana County Sheriff,Police Maverick,Police Maverick,,,livery on a plain vehicle,yes,works,Repainted white.
+Mariana County Sheriff,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,Repainted white.
 N.O.O.S.E.,,,,,livery on a plain vehicle,no,taken out,
 N.O.O.S.E.,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 N.O.O.S.E.,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
@@ -151,7 +162,7 @@ N.O.O.S.E.,Biff (livery 1),Biff (livery 1),,,livery on a plain vehicle,yes,works
 N.O.O.S.E.,Biff (livery 2),Biff (livery 2),,,livery on a plain vehicle,yes,works,
 N.O.O.S.E.,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
 N.O.O.S.E.,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,the game's preset as it is,yes,works,
-N.O.O.S.E.,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
+N.O.O.S.E.,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
 N.O.O.S.E.,Como,Como,,,livery on a plain vehicle,yes,works,
 N.O.O.S.E.,Garda,Garda,,,livery on a plain vehicle,yes,works,
 N.O.O.S.E.,Lowline,Police Lowline (config 2),801b48c7,e72c86983fef4c16,preset + department livery and lights,yes,works,
@@ -162,44 +173,49 @@ N.O.O.S.E.,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,preset + 
 N.O.O.S.E.,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,the game's preset as it is,yes,works,
 N.O.O.S.E.,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
 N.O.O.S.E.,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
-N.O.O.S.E.,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+N.O.O.S.E.,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
 N.O.O.S.E.,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 N.O.O.S.E.,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 N.O.O.S.E.,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 N.O.O.S.E.,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,no,works,Good; the odd door colour is the game's own. The driver's door can come out another colour: the game does that on older models.
 N.O.O.S.E.,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,
 National Coast Guard,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-National Coast Guard,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-National Coast Guard,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,the game's preset as it is,no,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
-National Coast Guard,Garda,Garda,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white. An orange second colour would be better: no orange paint is known yet.
-National Coast Guard,Granger 3600LX,Granger 3600LX,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this). Maybe too glossy.
-National Coast Guard,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-National Coast Guard,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
+National Coast Guard,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+National Coast Guard,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,the game's preset as it is,yes,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
+National Coast Guard,Garda,Garda,,,livery on a plain vehicle,yes,works,Repainted white. An orange second colour would be better: no orange paint is known yet.
+National Coast Guard,Granger 3600LX,Granger 3600LX,,,livery on a plain vehicle,yes,works,No lights: this model may have no light parts for it (all boats are like this). Maybe too glossy.
+National Coast Guard,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+National Coast Guard,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
 National Coast Guard,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
-National Coast Guard,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first. A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-National Coast Guard,Reclaimer,Reclaimer,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this).
-National Coast Guard,Rhode,Rhode,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this).
+National Coast Guard,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"Repainted white, with the preset's own colour taken off first. A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+National Coast Guard,Reclaimer,Reclaimer,,,livery on a plain vehicle,yes,works,No lights: this model may have no light parts for it (all boats are like this).
+National Coast Guard,Rhode,Rhode,,,livery on a plain vehicle,yes,works,No lights: this model may have no light parts for it (all boats are like this).
 National Coast Guard,Volatus,Volatus,,,livery on a plain vehicle,yes,works,
 Port Gellhorn Police,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-Port Gellhorn Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Port Gellhorn Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending. Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
+Port Gellhorn Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Port Gellhorn Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Re-checked in its department's colour. Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
 Port Gellhorn Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
-Port Gellhorn Police,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,"fixed after the test, waiting for a re-check",Tested before its department colour was loaded; re-check pending.
-Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
+Port Gellhorn Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,yes,works,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Re-checked in its department's colour. Fixed: it came out plain; the department's livery and lights go on now."
+Port Gellhorn Police,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,works,Re-checked in its department's colour.
+Port Gellhorn Police,Port Gellhorn Police Bison 1800,Port Gellhorn Police Bison 1800,,,copied street car,yes,works,
+Port Gellhorn Police,Port Gellhorn Police Blast,Port Gellhorn Police Blast,,,copied street car,yes,works,
+Port Gellhorn Police,Port Gellhorn Police Stanier G2,Port Gellhorn Police Stanier G2,,,copied street car,yes,works,
+Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 18),97a7bb1f,bf0a70c52349c98f,preset + department livery and lights,yes,works,Re-checked in its department's colour.
+Port Gellhorn Police,Stanier G2,Police Stanier G2 (config 6),854b47c9,bf0a70c52349c98f,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
 Vice Beach Police,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 Vice Beach Police,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
 Vice Beach Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,
 Vice Beach Police,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,broken,taken out,Taken out: A buggy build (odd underglow).
 Vice Beach Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,
-Vice Beach Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
+Vice Beach Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,no,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
+Vice Beach Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,yes,works,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
 Vice Beach Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
 Vice Beach Police,Gauntlet Hellfire,Police Gauntlet Hellfire (config 15),c41e78f9,1e4c5b339626c217,the game's preset as it is,yes,works,
 Vice Beach Police,Gauntlet Hellfire,Police Gauntlet Hellfire slicktop (config 14),d5df1c7e,1e4c5b339626c217,preset + department livery and lights,yes,works,
 Vice Beach Police,L20S,L20S,,,livery on a plain vehicle,yes,works,
-Vice Beach Police,Rhode,Rhode,,,livery on a plain vehicle,yes,works,
+Vice Beach Police,Rhode,Rhode,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this).
 Vice Beach Police,Scorcher,Scorcher,,,livery on a plain vehicle,yes,works,
 Vice Beach Police,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,
 Vice Beach Police,Verus,Verus,,,livery on a plain vehicle,yes,works,
@@ -218,7 +234,7 @@ Vice City Police,Lowline,Police Lowline (config 9),ff414715,e72c86983fef4c16,pre
 Vice City Police,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"works, with a known issue","Comes out satin, not gloss. The finish can't be set yet: no part we know chooses gloss, satin or matte."
 Vice City Police,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
 Vice City Police,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,
-Vice City Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Vice City Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
 Vice City Police,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,
 Vice City Police,Stanier G2,Police Stanier G2 (config 16),f8c0fd50,bf0a70c52349c98f,preset + department livery and lights,yes,works,
 Vice City Police,Stanier G2,Police Stanier G2 (config 17),85d99783,bf0a70c52349c98f,preset + department livery and lights,yes,works,
@@ -228,42 +244,56 @@ Vice-Dale Police,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d52
 Vice-Dale Police,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,the game's preset as it is,yes,works,
 Vice-Dale Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,
 Vice-Dale Police,Bison 1800,Bison 1800 (bison1800_police_excon_rarevehicles_preset1),2f56bea2,090032e09079f6fe,preset + department livery and lights,no,taken out,Taken out: A buggy build (odd underglow).
-Vice-Dale Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Vice-Dale Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Cases in the back: that's the game's own build. Has cases in the back: the game's own build.
-Vice-Dale Police,Buzzard,Buzzard,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Vice-Dale Police,Garda,Garda,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Vice-Dale Police,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check",Unmarked: an everyday colour each spawn.
-Vice-Dale Police,L20S,L20S,,,livery on a plain vehicle,no,"works, with a known issue",No lights: this model may have no light parts for it (all boats are like this).
-Vice-Dale Police,Landstalker XL,Police Landstalker XL (config 4),697ee79e,0969e976d376e60b,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted black, with the preset's own colour taken off first. Black: a ghost unit."
-Vice-Dale Police,Lurepredator,Lurepredator,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Vice-Dale Police,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
-Vice-Dale Police,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,no,"fixed after the test, waiting for a re-check","Repainted white, with the preset's own colour taken off first."
+Vice-Dale Police,Bison 1800,Police Bison 1800 (config 18),a5c7ced3,090032e09079f6fe,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Vice-Dale Police,Bison 1800,Police Bison 1800 slicktop (config 21),0846075e,090032e09079f6fe,preset + department livery and lights,yes,works,Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build.
+Vice-Dale Police,Buzzard,Buzzard,,,livery on a plain vehicle,yes,works,Repainted white.
+Vice-Dale Police,Garda,Garda,,,livery on a plain vehicle,yes,works,Repainted white.
+Vice-Dale Police,Granger,Police Granger slicktop (config 2) (unmarked),6af3c579,1226efafee3cce80,"preset, livery and lights off (unmarked)",yes,works,Unmarked: an everyday colour each spawn.
+Vice-Dale Police,L20S,L20S,,,livery on a plain vehicle,yes,works,No lights: this model may have no light parts for it (all boats are like this).
+Vice-Dale Police,Landstalker XL,Police Landstalker XL (config 4),697ee79e,0969e976d376e60b,preset + department livery and lights,yes,works,"Repainted black, with the preset's own colour taken off first. Black: a ghost unit."
+Vice-Dale Police,Lurepredator,Lurepredator,,,livery on a plain vehicle,yes,works,Repainted white.
+Vice-Dale Police,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
+Vice-Dale Police,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,"Repainted white, with the preset's own colour taken off first."
 Vice-Dale Police,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,the game's preset as it is,yes,works,
-Vice-Dale Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
-Vice-Dale Police,Police Maverick,Police Maverick,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Vice-Dale Police,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Vice-Dale Police,Police Maverick,Police Maverick,,,livery on a plain vehicle,yes,works,Repainted white.
 Vice-Dale Police,Riot,Police Riot (config 3),40343996,0bb9fdefc4bde3db,the game's preset as it is,yes,works,
 Vice-Dale Police,Riot,Police Riot (config 4),2e6f160c,0bb9fdefc4bde3db,the game's preset as it is,yes,works,
-Vice-Dale Police,Riot,Police Riot (config 7),f988ac40,0bb9fdefc4bde3db,the game's preset as it is,no,works,Another variant: fine.
+Vice-Dale Police,Riot,Police Riot (config 7),f988ac40,0bb9fdefc4bde3db,the game's preset as it is,yes,works,Another variant: fine.
 Vice-Dale Police,Riot,Police Riot slicktop (config 1),2ad00ec2,0bb9fdefc4bde3db,preset + department livery and lights,no,taken out,Taken out: Riot slicktop (config 1) comes out invisible; config 2 is the working slicktop.
-Vice-Dale Police,Riot,Police Riot slicktop (config 2),98a26a65,0bb9fdefc4bde3db,the game's preset as it is,no,works,Perfect.
+Vice-Dale Police,Riot,Police Riot slicktop (config 2),98a26a65,0bb9fdefc4bde3db,the game's preset as it is,yes,works,Perfect.
 Vice-Dale Police,Riot,Police Riot slicktop (config 5),53dee0eb,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",no,taken out,Taken out: A repeat of the other Riot slicktop.
-Vice-Dale Police,Riot,Police Riot slicktop (config 6) (unmarked),51f4dd17,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",no,works,The black version: fine.
-Vice-Dale Police,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
-Vice-Dale Police,Valkyrie,Valkyrie,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted black.
-Vice-Dale Police,Vice-Dale Lowline,Vice-Dale Lowline,,,copied street car,no,"fixed after the test, waiting for a re-check",Clean wear items fitted. Fixed: the street car's dirt came with it (dark windscreen); it's clean now.
+Vice-Dale Police,Riot,Police Riot slicktop (config 6) (unmarked),51f4dd17,0bb9fdefc4bde3db,"preset, livery and lights off (unmarked)",yes,works,The black version: fine.
+Vice-Dale Police,Sovereign 107,Sovereign 107,,,livery on a plain vehicle,yes,works,Repainted white.
+Vice-Dale Police,Valkyrie,Valkyrie,,,livery on a plain vehicle,yes,works,Repainted black.
+Vice-Dale Police,Vice-Dale Lowline,Vice-Dale Lowline,,,copied street car,yes,works,Clean wear items fitted. Fixed: the street car's dirt came with it (dark windscreen); it's clean now.
 Waning Sands Police,'19 Buffalo,Police '19 Buffalo (config 3),2b92961d,006fb8715d528cae,preset + department livery and lights,yes,works,
 Waning Sands Police,'19 Buffalo,Police '19 Buffalo (config 8),45fb4b06,006fb8715d528cae,preset + department livery and lights,yes,works,
 Waning Sands Police,'19 Buffalo,Police '19 Buffalo slicktop (config 7) (unmarked),28a11052,006fb8715d528cae,"preset, livery and lights off (unmarked)",yes,works,
 Watson Bay Police,,,,,livery on a plain vehicle,no,taken out,Taken out: Its livery changed nothing on the Como.
-Watson Bay Police,'95 Bison 900,'95 Bison 900,,,livery on a plain vehicle,no,"fixed after the test, waiting for a re-check",Repainted white.
+Watson Bay Police,'95 Bison 900,'95 Bison 900,,,livery on a plain vehicle,no,"works, with a known issue",Repainted white. Looks good. A grey and black box on the roof is where a light bar would sit; this one has none.
 Watson Bay Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
+Watson Bay Police,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,yes,works,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
 Wildlife Conservation,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,"preset, livery and lights off (unmarked)",no,taken out,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
-Wildlife Conservation,Manchez,Manchez,,,livery on a plain vehicle,no,"works, with a known issue",Colour not confirmed: what does Wildlife Conservation really use?
-Wildlife Conservation,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,no,"works, with a known issue",Colour not confirmed: what does Wildlife Conservation really use?
-Wildlife Conservation,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,no,"works, with a known issue",Colour not confirmed: what does Wildlife Conservation really use?
-Wildlife Conservation,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,no,"works, with a known issue",Colour not confirmed: what does Wildlife Conservation really use?
-Wildlife Conservation,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",no,"fixed after the test, waiting for a re-check","A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+Wildlife Conservation,Blast,Police Blast slicktop (config 19),f6f6c993,fda9bea1d416f987,preset + department livery and lights,yes,works,"A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
+Wildlife Conservation,Manchez,Manchez,,,livery on a plain vehicle,yes,works,Colour not confirmed: what does Wildlife Conservation really use?
+Wildlife Conservation,Montagne,Police Montagne (police config 0),dcb8497d,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Colour not confirmed: what does Wildlife Conservation really use?
+Wildlife Conservation,Montagne,Police Montagne (police config 1),efd4efb6,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Colour not confirmed: what does Wildlife Conservation really use?
+Wildlife Conservation,Montagne,Police Montagne (police config 2),01001210,ab8a9425d879b1c4,preset + department livery and lights,yes,works,Colour not confirmed: what does Wildlife Conservation really use?
+Wildlife Conservation,Montagne,Unmarked Montagne (config 13) (unmarked),d054c877,ab8a9425d879b1c4,"preset, livery and lights off (unmarked)",yes,works,"A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
 doc,'98 Burrito,'98 Burrito,,,livery on a plain vehicle,no,works,Rust fixed: it's cleaned before the livery goes on.
 doc,Yosemite 1500,Yosemite 1500,,,livery on a plain vehicle,yes,works,
+doj,Maverick,Maverick,,,livery on a plain vehicle,yes,works,Moved to its right department. Moved from N.O.O.S.E.: it shows DOJ markings.
 ~fire,Ambulance,Vice City Ambulance (config 4),f0c2ed76,3b0670bea7102573,the game's preset as it is,no,works,Named after its department.
-~fire,Pumper,Vice-Dale Fire & EMS Pumper (config 0),3ae0c98b,9f174535f0776a5b,the game's preset as it is,no,works,Named after its department.
+~fire,Brooks Healthcare Ambulance,Brooks Healthcare Ambulance,,,copied street car,yes,works,
+~fire,Brooks Healthcare Medical Transit,Brooks Healthcare Medical Transit,,,copied street car,yes,works,
+~fire,City of Capri Police Gauntlet Hellfire,City of Capri Police Gauntlet Hellfire,,,copied street car,yes,works,
+~fire,Fast Pass Ambulance,Fast Pass Ambulance,,,copied street car,yes,works,
+~fire,Kelly County Pumper,Kelly County Pumper,,,copied street car,yes,works,
+~fire,Mariana County Pumper,Mariana County Pumper,,,copied street car,yes,works,
+~fire,Pumper,Vice-Dale Fire & EMS Pumper (config 0),3ae0c98b,9f174535f0776a5b,the game's preset as it is,yes,works,Named after its department.
+~fire,Vice Beach Police Gauntlet Hellfire V1,Vice Beach Police Gauntlet Hellfire V1,,,copied street car,yes,works,
+~fire,Vice City Critical Care Ambulance,Vice City Critical Care Ambulance,,,copied street car,yes,works,
+~fire,Vice-Dale Ambulance,Vice-Dale Ambulance,,,copied street car,yes,works,
+~fire,Vice-Dale Fire Rescue Ambulance (other),Vice-Dale Fire Rescue Ambulance (other),,,copied street car,yes,works,
+~fire,Vice-Dale Green Pumper,Vice-Dale Green Pumper,,,copied street car,yes,works,

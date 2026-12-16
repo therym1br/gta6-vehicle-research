@@ -2,7 +2,7 @@
  "source": "https://github.com/therym1br/gta6-vehicle-research",
  "license": "MIT",
  "game": "PC 1.0, seen through SixM client build 192",
- "about": "An in-game test (16 Dec 2026, SixM client build 192) of the game's police, fire and EMS presets spawned through SixM, one department at a time. verdict is what the tester said; status is where it stands now. The presets' own part lists are not here: see Save Garage by NotHGM (https://github.com/NotHGM/save-garage, GPL-3.0).",
+ "about": "An in-game test (16 Dec 2026, SixM client build 192) of the game's police, fire and EMS presets spawned through SixM, one department at a time, then a re-check of every fixed one the same day. verdict is the tester's latest answer (a 'no' can be a note, see notes); status is where it stands now. The presets' own part lists are not here: see Save Garage by NotHGM (https://github.com/NotHGM/save-garage, GPL-3.0).",
  "results": [
   {
    "department": "Ambrosia Police",
@@ -12,8 +12,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -36,8 +36,8 @@
    "preset": "a5c7ced3",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -48,9 +48,9 @@
    "preset": "0846075e",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "yes",
+   "verdict": "no",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Ambrosia Police",
@@ -108,7 +108,7 @@
    "preset": "ff414715",
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
    "notes": "Small changes from the others, kept on purpose."
   },
@@ -156,8 +156,8 @@
    "preset": "28a11052",
    "model_hash": "006fb8715d528cae",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Unmarked: an everyday colour each spawn."
   },
   {
@@ -168,8 +168,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -180,8 +180,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "copied street car",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Clean wear items fitted. Fixed: it came out rusty; it's clean now."
   },
   {
@@ -276,9 +276,21 @@
    "preset": "28a11052",
    "model_hash": "006fb8715d528cae",
    "tested_as": "preset, livery and lights off (unmarked)",
+   "verdict": "no",
+   "status": "works",
+   "notes": "Perfect; the bottom panel isn't police livery, a nice touch."
+  },
+  {
+   "department": "City of Capri Police",
+   "department_id": "capri",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
    "verdict": "yes",
    "status": "works",
-   "notes": null
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
   },
   {
    "department": "City of Capri Police",
@@ -373,8 +385,8 @@
    "model_hash": "1e4c5b339626c217",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Clean wear items fitted. The odd tyres may have been mud: it's cleaned now."
+   "status": "works",
+   "notes": "Clean wear items fitted. Clean now. The driver's side panel can come out another colour: the game does that on older models."
   },
   {
    "department": "City of Capri Police",
@@ -516,8 +528,8 @@
    "preset": "6af3c579",
    "model_hash": "1226efafee3cce80",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Unmarked: an everyday colour each spawn."
   },
   {
@@ -577,8 +589,8 @@
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -589,8 +601,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -601,8 +613,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -612,9 +624,9 @@
    "preset": "0846075e",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Kelly County Sheriff",
@@ -624,8 +636,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green."
   },
   {
@@ -636,9 +648,9 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. No lights: this model may have no light parts for it (all boats are like this)."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Kelly County Sheriff",
@@ -648,9 +660,21 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
+  },
+  {
+   "department": "Kelly County Sheriff",
+   "department_id": "kelly",
+   "vehicle": "Kelly County Sheriff Montagne",
+   "label": "Kelly County Sheriff Montagne",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
   },
   {
    "department": "Kelly County Sheriff",
@@ -660,8 +684,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -673,8 +697,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -685,8 +709,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -696,8 +720,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -708,8 +732,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green."
   },
   {
@@ -721,8 +745,8 @@
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Kelly County Sheriff",
@@ -732,8 +756,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green."
   },
   {
@@ -744,9 +768,45 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green."
+  },
+  {
+   "department": "Key Lento Police",
+   "department_id": "keylento",
+   "vehicle": "Key Lento Police Lowline",
+   "label": "Key Lento Police Lowline",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Key Lento Police",
+   "department_id": "keylento",
+   "vehicle": "Key Lento Police Montagne",
+   "label": "Key Lento Police Montagne",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Key Lento Police",
+   "department_id": "keylento",
+   "vehicle": "Key Lento Police Montagne",
+   "label": "Key Lento Police Montagne",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
   },
   {
    "department": "Key Lento Police",
@@ -757,8 +817,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "the game's preset as it is",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Key Lento Police",
@@ -769,8 +829,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Key Lento Police",
@@ -781,8 +841,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "the game's preset as it is",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Key Lento Police",
@@ -793,8 +853,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Key Lento Police",
@@ -804,9 +864,9 @@
    "preset": "ff414715",
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. Small changes from the others, looks good."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. Small changes from the others, looks good."
   },
   {
    "department": "Key Lento Police",
@@ -816,8 +876,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -828,8 +888,8 @@
    "preset": "efd4efb6",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -841,8 +901,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Key Lento Police",
@@ -853,8 +913,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
+   "status": "works",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. The lights work now. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
    "department": "Key Lento Police",
@@ -864,9 +924,9 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "verdict": "no",
+   "status": "works, with a known issue",
+   "notes": "Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Leonard County Sheriff",
@@ -889,8 +949,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. The V light bar works well."
+   "status": "works",
+   "notes": "Re-checked in its department's colour. The V light bar works well. Its trunk accessories come at random (one had a smoker): the game's own build."
   },
   {
    "department": "Leonard County Sheriff",
@@ -901,8 +961,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. White here, kept as a different option. Has cases in the back: the game's own build."
+   "status": "works",
+   "notes": "Re-checked in its department's colour. White here, kept as a different option. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Leonard County Sheriff",
@@ -919,13 +979,25 @@
   {
    "department": "Leonard County Sheriff",
    "department_id": "leonard",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
+   "verdict": "no",
+   "status": "not right yet",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Re-checked in its department's colour. Re-check: the SHERIFF text runs over the car's own markings, which the other sheriff Blasts don't do."
+  },
+  {
+   "department": "Leonard County Sheriff",
+   "department_id": "leonard",
    "vehicle": "Buzzard",
    "label": "Buzzard",
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -955,14 +1027,62 @@
   {
    "department": "Leonard County Sheriff",
    "department_id": "leonard",
+   "vehicle": "Leonard County Sheriff Bison 1800",
+   "label": "Leonard County Sheriff Bison 1800",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Leonard County Sheriff",
+   "department_id": "leonard",
+   "vehicle": "Leonard County Sheriff Blast",
+   "label": "Leonard County Sheriff Blast",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Leonard County Sheriff",
+   "department_id": "leonard",
+   "vehicle": "Leonard County Sheriff Lowline",
+   "label": "Leonard County Sheriff Lowline",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Leonard County Sheriff",
+   "department_id": "leonard",
+   "vehicle": "Leonard County Sheriff Montagne",
+   "label": "Leonard County Sheriff Montagne",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Leonard County Sheriff",
+   "department_id": "leonard",
    "vehicle": "Lowline",
    "label": "Police Lowline (config 2)",
    "preset": "801b48c7",
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green, with the preset's own colour taken off first."
+   "status": "works",
+   "notes": "Repainted green, with the preset's own colour taken off first. The right green."
   },
   {
    "department": "Leonard County Sheriff",
@@ -973,8 +1093,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green, with the preset's own colour taken off first."
+   "status": "works",
+   "notes": "Repainted green, with the preset's own colour taken off first. The right green."
   },
   {
    "department": "Leonard County Sheriff",
@@ -985,8 +1105,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green, with the preset's own colour taken off first."
+   "status": "works",
+   "notes": "Repainted green, with the preset's own colour taken off first. The right green."
   },
   {
    "department": "Leonard County Sheriff",
@@ -997,8 +1117,8 @@
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green, with the preset's own colour taken off first."
+   "status": "works",
+   "notes": "Repainted green, with the preset's own colour taken off first. The right green."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1008,8 +1128,8 @@
    "preset": "ff414715",
    "model_hash": "e72c86983fef4c16",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green, with the preset's own colour taken off first."
   },
   {
@@ -1020,8 +1140,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -1034,7 +1154,7 @@
    "tested_as": "the game's preset as it is",
    "verdict": "no",
    "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. The right Montagne for this department."
+   "notes": "Repainted green, with the preset's own colour taken off first."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1045,8 +1165,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. All white: fine."
+   "status": "works",
+   "notes": "Re-checked in its department's colour. In the department's green: right."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1056,8 +1176,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -1068,8 +1188,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1093,8 +1213,8 @@
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1105,8 +1225,8 @@
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1117,8 +1237,8 @@
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1141,8 +1261,8 @@
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1177,8 +1297,8 @@
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green."
+   "status": "not right yet",
+   "notes": "Repainted green. Re-check: a pearlescent red still shows through the green, and it has no lights. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1188,9 +1308,9 @@
    "preset": "f8c0fd50",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "yes",
+   "verdict": "no",
    "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "notes": "Repainted black, with the preset's own colour taken off first."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1202,7 +1322,7 @@
    "tested_as": "the game's preset as it is",
    "verdict": "no",
    "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. Green, looks great."
+   "notes": "Repainted black, with the preset's own colour taken off first."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1212,9 +1332,9 @@
    "preset": "97a7bb1f",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "yes",
+   "verdict": "no",
    "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "notes": "Repainted black, with the preset's own colour taken off first."
   },
   {
    "department": "Leonard County Sheriff",
@@ -1224,8 +1344,8 @@
    "preset": "854b47c9",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
   },
   {
@@ -1236,8 +1356,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted green."
   },
   {
@@ -1249,8 +1369,8 @@
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted green."
+   "status": "works, with a known issue",
+   "notes": "Repainted green. Looks good. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Leonida Highway Patrol",
@@ -1297,8 +1417,8 @@
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted black, with the preset's own colour taken off first. Gloss black asked for: black is set. The finish can't be set yet: no part we know chooses gloss, satin or matte."
+   "status": "works, with a known issue",
+   "notes": "Repainted black, with the preset's own colour taken off first. Black, but still matte, not gloss. The finish can't be set yet: no part we know chooses gloss, satin or matte."
   },
   {
    "department": "Leonida Highway Patrol",
@@ -1332,8 +1452,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -1344,8 +1464,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
@@ -1356,9 +1476,9 @@
    "preset": "2f56bea2",
    "model_hash": "090032e09079f6fe",
    "tested_as": "the game's preset as it is",
-   "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "verdict": "no",
+   "status": "works, with a known issue",
+   "notes": "Re-checked in its department's colour. Comes out matte, not gloss. The finish can't be set yet: no part we know chooses gloss, satin or matte."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1369,8 +1489,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. The V light bar works great."
+   "status": "works, with a known issue",
+   "notes": "Re-checked in its department's colour. The V light bar works great; it comes out matte. The finish can't be set yet: no part we know chooses gloss, satin or matte."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1381,8 +1501,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. White is right here. Has cases in the back: the game's own build."
+   "status": "works",
+   "notes": "Re-checked in its department's colour. White is right here, for this model only. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1392,8 +1512,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black."
   },
   {
@@ -1404,8 +1524,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
@@ -1416,9 +1536,9 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. The grey is kept."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. The grey is kept."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1435,14 +1555,26 @@
   {
    "department": "Lummox County Sheriff",
    "department_id": "lummox",
+   "vehicle": "Lummox County Sheriff Bison 1800",
+   "label": "Lummox County Sheriff Bison 1800",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Lummox County Sheriff",
+   "department_id": "lummox",
    "vehicle": "Lurepredator",
    "label": "Lurepredator",
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. No lights: this model may have no light parts for it (all boats are like this)."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1452,8 +1584,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black."
   },
   {
@@ -1464,8 +1596,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black."
   },
   {
@@ -1478,7 +1610,7 @@
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
    "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted black, with the preset's own colour taken off first."
+   "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1488,8 +1620,8 @@
    "preset": "85d99783",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black, with the preset's own colour taken off first."
   },
   {
@@ -1500,8 +1632,8 @@
    "preset": "97a7bb1f",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -1512,9 +1644,9 @@
    "preset": "854b47c9",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "the game's preset as it is",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. The odd side panel is the game's own. The driver's door can come out another colour: the game does that on older models."
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Re-checked in its department's colour. The odd side panel is the game's own. The driver's door can come out another colour: the game does that on older models."
   },
   {
    "department": "Lummox County Sheriff",
@@ -1524,8 +1656,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black."
   },
   {
@@ -1536,8 +1668,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1560,8 +1692,8 @@
    "preset": "a5c7ced3",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -1574,7 +1706,7 @@
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Mariana County Sheriff",
@@ -1584,8 +1716,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1596,8 +1728,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1692,8 +1824,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1704,8 +1836,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -1838,7 +1970,7 @@
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "N.O.O.S.E.",
@@ -1968,8 +2100,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -2052,8 +2184,8 @@
    "preset": "a5c7ced3",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2064,9 +2196,9 @@
    "preset": "0846075e",
    "model_hash": "090032e09079f6fe",
    "tested_as": "the game's preset as it is",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "National Coast Guard",
@@ -2076,8 +2208,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white. An orange second colour would be better: no orange paint is known yet."
   },
   {
@@ -2088,8 +2220,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "No lights: this model may have no light parts for it (all boats are like this). Maybe too glossy."
   },
   {
@@ -2100,8 +2232,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2112,8 +2244,8 @@
    "preset": "efd4efb6",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2136,8 +2268,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first. A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -2148,8 +2280,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
@@ -2160,8 +2292,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
@@ -2196,8 +2328,8 @@
    "preset": "a5c7ced3",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2209,8 +2341,8 @@
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending. Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "status": "works",
+   "notes": "Re-checked in its department's colour. Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Port Gellhorn Police",
@@ -2227,14 +2359,62 @@
   {
    "department": "Port Gellhorn Police",
    "department_id": "gellhorn",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
+   "verdict": "yes",
+   "status": "works",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Re-checked in its department's colour. Fixed: it came out plain; the department's livery and lights go on now."
+  },
+  {
+   "department": "Port Gellhorn Police",
+   "department_id": "gellhorn",
    "vehicle": "Lurepredator",
    "label": "Lurepredator",
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
+  },
+  {
+   "department": "Port Gellhorn Police",
+   "department_id": "gellhorn",
+   "vehicle": "Port Gellhorn Police Bison 1800",
+   "label": "Port Gellhorn Police Bison 1800",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Port Gellhorn Police",
+   "department_id": "gellhorn",
+   "vehicle": "Port Gellhorn Police Blast",
+   "label": "Port Gellhorn Police Blast",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "Port Gellhorn Police",
+   "department_id": "gellhorn",
+   "vehicle": "Port Gellhorn Police Stanier G2",
+   "label": "Port Gellhorn Police Stanier G2",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
   },
   {
    "department": "Port Gellhorn Police",
@@ -2245,8 +2425,8 @@
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Port Gellhorn Police",
@@ -2257,8 +2437,8 @@
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Port Gellhorn Police",
@@ -2269,8 +2449,8 @@
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Tested before its department colour was loaded; re-check pending."
+   "status": "works",
+   "notes": "Re-checked in its department's colour."
   },
   {
    "department": "Port Gellhorn Police",
@@ -2280,8 +2460,8 @@
    "preset": "854b47c9",
    "model_hash": "bf0a70c52349c98f",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first. The driver's door can come out another colour: the game does that on older models."
   },
   {
@@ -2354,7 +2534,19 @@
    "tested_as": "preset + department livery and lights",
    "verdict": "no",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
+  },
+  {
+   "department": "Vice Beach Police",
+   "department_id": "vbpd",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
+   "verdict": "yes",
+   "status": "works",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
   },
   {
    "department": "Vice Beach Police",
@@ -2412,9 +2604,9 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "yes",
-   "status": "works",
-   "notes": null
+   "verdict": "no",
+   "status": "works, with a known issue",
+   "notes": "No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
    "department": "Vice Beach Police",
@@ -2640,8 +2832,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -2760,8 +2952,8 @@
    "preset": "a5c7ced3",
    "model_hash": "090032e09079f6fe",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2774,7 +2966,7 @@
    "tested_as": "preset + department livery and lights",
    "verdict": "yes",
    "status": "works",
-   "notes": "Cases in the back: that's the game's own build. Has cases in the back: the game's own build."
+   "notes": "Cases in the back: that's the game's own build. Cases or crates in the back can come and go at random (gone after a respawn): the game's own build."
   },
   {
    "department": "Vice-Dale Police",
@@ -2784,8 +2976,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -2796,8 +2988,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -2808,8 +3000,8 @@
    "preset": "6af3c579",
    "model_hash": "1226efafee3cce80",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Unmarked: an everyday colour each spawn."
   },
   {
@@ -2820,8 +3012,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "No lights: this model may have no light parts for it (all boats are like this)."
   },
   {
@@ -2832,8 +3024,8 @@
    "preset": "697ee79e",
    "model_hash": "0969e976d376e60b",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black, with the preset's own colour taken off first. Black: a ghost unit."
   },
   {
@@ -2844,8 +3036,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -2856,8 +3048,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2868,8 +3060,8 @@
    "preset": "efd4efb6",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white, with the preset's own colour taken off first."
   },
   {
@@ -2892,8 +3084,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -2904,8 +3096,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -2940,7 +3132,7 @@
    "preset": "f988ac40",
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "the game's preset as it is",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
    "notes": "Another variant: fine."
   },
@@ -2964,7 +3156,7 @@
    "preset": "98a26a65",
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "the game's preset as it is",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
    "notes": "Perfect."
   },
@@ -2988,7 +3180,7 @@
    "preset": "51f4dd17",
    "model_hash": "0bb9fdefc4bde3db",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
    "notes": "The black version: fine."
   },
@@ -3000,8 +3192,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted white."
   },
   {
@@ -3012,8 +3204,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Repainted black."
   },
   {
@@ -3024,8 +3216,8 @@
    "preset": null,
    "model_hash": null,
    "tested_as": "copied street car",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Clean wear items fitted. Fixed: the street car's dirt came with it (dark windscreen); it's clean now."
   },
   {
@@ -3085,8 +3277,8 @@
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
    "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
-   "notes": "Repainted white."
+   "status": "works, with a known issue",
+   "notes": "Repainted white. Looks good. A grey and black box on the roof is where a light bar would sit; this one has none."
   },
   {
    "department": "Watson Bay Police",
@@ -3101,6 +3293,18 @@
    "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
   },
   {
+   "department": "Watson Bay Police",
+   "department_id": "watson",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
+   "verdict": "yes",
+   "status": "works",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
+  },
+  {
    "department": "Wildlife Conservation",
    "department_id": "wildlife",
    "vehicle": "Blast",
@@ -3115,13 +3319,25 @@
   {
    "department": "Wildlife Conservation",
    "department_id": "wildlife",
+   "vehicle": "Blast",
+   "label": "Police Blast slicktop (config 19)",
+   "preset": "f6f6c993",
+   "model_hash": "fda9bea1d416f987",
+   "tested_as": "preset + department livery and lights",
+   "verdict": "yes",
+   "status": "works",
+   "notes": "A light pattern added (it had none, so its lights didn't work). Department livery and lights added (it came out plain). Fixed: it came out plain; the department's livery and lights go on now."
+  },
+  {
+   "department": "Wildlife Conservation",
+   "department_id": "wildlife",
    "vehicle": "Manchez",
    "label": "Manchez",
    "preset": null,
    "model_hash": null,
    "tested_as": "livery on a plain vehicle",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Colour not confirmed: what does Wildlife Conservation really use?"
   },
   {
@@ -3132,8 +3348,8 @@
    "preset": "dcb8497d",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Colour not confirmed: what does Wildlife Conservation really use?"
   },
   {
@@ -3144,8 +3360,8 @@
    "preset": "efd4efb6",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Colour not confirmed: what does Wildlife Conservation really use?"
   },
   {
@@ -3156,8 +3372,8 @@
    "preset": "01001210",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset + department livery and lights",
-   "verdict": "no",
-   "status": "works, with a known issue",
+   "verdict": "yes",
+   "status": "works",
    "notes": "Colour not confirmed: what does Wildlife Conservation really use?"
   },
   {
@@ -3168,8 +3384,8 @@
    "preset": "d054c877",
    "model_hash": "ab8a9425d879b1c4",
    "tested_as": "preset, livery and lights off (unmarked)",
-   "verdict": "no",
-   "status": "fixed after the test, waiting for a re-check",
+   "verdict": "yes",
+   "status": "works",
    "notes": "A light pattern added (it had none, so its lights didn't work). Clean wear items fitted. Fixed: it had no light pattern (the lights were there but didn't work), and it came out muddy."
   },
   {
@@ -3197,6 +3413,18 @@
    "notes": null
   },
   {
+   "department": "doj",
+   "department_id": "doj",
+   "vehicle": "Maverick",
+   "label": "Maverick",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "livery on a plain vehicle",
+   "verdict": "yes",
+   "status": "works",
+   "notes": "Moved to its right department. Moved from N.O.O.S.E.: it shows DOJ markings."
+  },
+  {
    "department": "~fire",
    "department_id": "~fire",
    "vehicle": "Ambulance",
@@ -3211,14 +3439,146 @@
   {
    "department": "~fire",
    "department_id": "~fire",
+   "vehicle": "Brooks Healthcare Ambulance",
+   "label": "Brooks Healthcare Ambulance",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Brooks Healthcare Medical Transit",
+   "label": "Brooks Healthcare Medical Transit",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "City of Capri Police Gauntlet Hellfire",
+   "label": "City of Capri Police Gauntlet Hellfire",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Fast Pass Ambulance",
+   "label": "Fast Pass Ambulance",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Kelly County Pumper",
+   "label": "Kelly County Pumper",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Mariana County Pumper",
+   "label": "Mariana County Pumper",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
    "vehicle": "Pumper",
    "label": "Vice-Dale Fire & EMS Pumper (config 0)",
    "preset": "3ae0c98b",
    "model_hash": "9f174535f0776a5b",
    "tested_as": "the game's preset as it is",
-   "verdict": "no",
+   "verdict": "yes",
    "status": "works",
    "notes": "Named after its department."
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Vice Beach Police Gauntlet Hellfire V1",
+   "label": "Vice Beach Police Gauntlet Hellfire V1",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Vice City Critical Care Ambulance",
+   "label": "Vice City Critical Care Ambulance",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Vice-Dale Ambulance",
+   "label": "Vice-Dale Ambulance",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Vice-Dale Fire Rescue Ambulance (other)",
+   "label": "Vice-Dale Fire Rescue Ambulance (other)",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
+  },
+  {
+   "department": "~fire",
+   "department_id": "~fire",
+   "vehicle": "Vice-Dale Green Pumper",
+   "label": "Vice-Dale Green Pumper",
+   "preset": null,
+   "model_hash": null,
+   "tested_as": "copied street car",
+   "verdict": "yes",
+   "status": "works",
+   "notes": null
   }
  ]
 }

@@ -4,8 +4,8 @@ Data: [`data/police-presets-in-sixm.json`](../data/police-presets-in-sixm.json) 
 Search: [SixM tests](https://therym1br.github.io/gta6-vehicle-research/#t=review).
 
 On 16 Dec 2026 we spawned every police, sheriff, fire and EMS vehicle on our server (SixM client build 192), one
-department at a time, looked at each one in game and answered yes or no with a note. **268 answers, 33 presets,
-21 departments.**
+department at a time, looked at each one in game and answered yes or no with a note. We fixed what we could, and the
+same day the tester went through every fixed one again. **298 answers, 33 presets, 22 departments.**
 
 ## How each vehicle was tested (`tested_as`)
 
@@ -21,12 +21,27 @@ department at a time, looked at each one in game and answered yes or no with a n
 
 | Now | Count |
 |---|---|
-| Works | 125 |
-| Works, with a known issue (in its notes) | 10 |
-| Fixed after the test, waiting for a re-check | 107 |
+| Works | 257 |
+| Works, with a known issue (in its notes) | 8 |
+| Changed after the re-check, waiting for another look | 5 |
+| Not right yet | 2 |
 | Taken out (doesn't work) | 26 |
 
-The tester said yes 138 times, no 129 times, and "broken" once.
+`verdict` is the tester's latest answer: yes 240 times, no 57 times, "broken" once. A "no" can be a note ("correct
+green", "lights work now"), so read `status` and `notes` for where a vehicle stands.
+
+## The re-check
+
+After the first round of fixes the tester looked at every changed vehicle again. 80 answers went from no to yes, and
+30 street copies that the first pass had missed were tested (29 yes). What the re-check found:
+
+- **Department colours work** once the department's colour is taken from a real copied car: Leonard County's green
+  and white is the one off its copied Lowline.
+- **Cases or crates in the back** of the Bison 1800 slicktop (`0846075e`) come and go at random and are gone after a
+  respawn: the game's own build. Trunk accessories on the Bison 1800 (`a5c7ced3`) are random too.
+- **A pearlescent red** shows through green on the Sovereign 107 helicopter (not fixed yet).
+- **The SHERIFF text** on one Blast slicktop (`f6f6c993`, Leonard County) runs over the car's own markings, which
+  the other sheriff Blasts don't do (not fixed yet).
 
 ## What went wrong, and the fixes
 
@@ -50,7 +65,8 @@ The tester said yes 138 times, no 129 times, and "broken" once.
 
 ## Known issues we can't fix yet
 
-- **Finish**: some come out satin, not gloss; no part is known that sets it.
+- **Finish**: some come out satin or matte, not gloss; no part is known that sets it.
+- **A box on the roof** of the '95 Bison 900 where a light bar would sit; it has none.
 - **No lights** on boats and on some livery-only vehicles: those models may have no light parts.
 - **Orange** for the Coast Guard's boats: no orange paint code known yet.
 - **The driver's door** can come out a different colour on older models (`854b47c9`): the game does that.
