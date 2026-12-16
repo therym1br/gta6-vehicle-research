@@ -1,0 +1,207 @@
+{
+ "source": "https://github.com/therym1br/gta6-vehicle-research",
+ "license": "MIT",
+ "game": "PC 1.0, seen through SixM client build 192",
+ "about": "A car's body paint is one colour item per layer: cmn_paint<layer>_colour_<colour>, layers 1-3 body, 4 trim, each in its own slot (paint<layer>_colour). Fitting a colour = fitting its three body items (and trim if wanted). Hashes are joaat of the lower-case name.",
+ "slots": {
+  "paint1_colour": "fdb508cb",
+  "paint1_specular": "ace68306",
+  "paint2_colour": "96853611",
+  "paint2_specular": "7f520968",
+  "paint3_colour": "5a3d8325",
+  "paint3_specular": "05271c29",
+  "paint4_colour": "e2a9482f",
+  "paint4_specular": "68dbe4f2",
+  "paint4_type": "6791dbb5"
+ },
+ "unnamed_slots": {
+  "32a87bf6": "Holds f9fd95f8 on a real black car. Not paint4_colour (that's e2a9482f); not named yet."
+ },
+ "colours": [
+  {
+   "colour": "black",
+   "layers": {
+    "1": "cd483452",
+    "2": "7d72166d",
+    "3": "82b443e2",
+    "4": "b6831b62"
+   },
+   "seen_on_copied_cars": ["'19 Buffalo", "Bison 1800", "Coquette D10", "Tempesta"],
+   "confirmed": true,
+   "note": "Black patrol cars. A complete black also fills an unnamed slot 32a87bf6 with f9fd95f8 (read off a real black car)."
+  },
+  {
+   "colour": "off_white",
+   "layers": {
+    "1": "07446f7b",
+    "2": "5efdceed",
+    "3": "f124d5aa",
+    "4": "3de3284b"
+   },
+   "seen_on_copied_cars": ["'19 Buffalo", "Ambulance", "Ambulance (other)", "Bison 1800", "Burrito", "Coquette D10", "Landstalker XL", "Lowline", "Montagne", "Shuttle", "Stanier G2"],
+   "confirmed": true,
+   "note": "What the game's white police cars and ambulances wear. Most \"white\" emergency vehicles are this, not white."
+  },
+  {
+   "colour": "white",
+   "layers": {
+    "1": "7607d92b",
+    "2": "9f1b818e",
+    "3": "87df3c39",
+    "4": "f53403d1"
+   },
+   "seen_on_copied_cars": ["Ambulance"],
+   "confirmed": true,
+   "note": "Pure white: seen on an ambulance, a Riot and a '19 Buffalo."
+  },
+  {
+   "colour": "frost_white",
+   "layers": {
+    "1": "0ea55bbc",
+    "2": "a9b1bc70",
+    "3": "deb43b7a",
+    "4": "7dbda4af"
+   },
+   "seen_on_copied_cars": ["Ambulance"],
+   "confirmed": true,
+   "note": "Seen on an ambulance."
+  },
+  {
+   "colour": "off_white2",
+   "layers": {
+    "1": "75c3687d",
+    "2": "117a52a4",
+    "3": "a5bd4c5d",
+    "4": "fa315f54"
+   },
+   "seen_on_copied_cars": ["Blast", "Gauntlet Hellfire"],
+   "confirmed": true,
+   "note": "A pale white; in the game's own presets on several police cars."
+  },
+  {
+   "colour": "taxi_yellow",
+   "layers": {
+    "1": "79b22037",
+    "2": "faa46813",
+    "3": "6f3318e6",
+    "4": "f249d33a"
+   },
+   "seen_on_copied_cars": ["Granger", "Minivan"],
+   "confirmed": true,
+   "note": "Taxis (Granger, Minivan)."
+  },
+  {
+   "colour": "bright_red",
+   "layers": {
+    "1": "28fca27b",
+    "2": "7f7b63bb",
+    "3": "1207b54a",
+    "4": "a309167c"
+   },
+   "seen_on_copied_cars": ["Pumper"],
+   "confirmed": true,
+   "note": "Fire trucks (with lime)."
+  },
+  {
+   "colour": "red",
+   "layers": {
+    "1": "3faff71e",
+    "2": "a0789ad9",
+    "3": "38e0f8b0",
+    "4": "88ecaf9e"
+   },
+   "seen_on_copied_cars": [],
+   "confirmed": false,
+   "note": "Not seen on a car yet; the name hashes to a code in the game's colour patterns."
+  },
+  {
+   "colour": "dark_green",
+   "layers": {
+    "1": "13ac6127",
+    "2": "ed4073a9",
+    "3": "6e0a9b3e",
+    "4": "df8e08b5"
+   },
+   "seen_on_copied_cars": ["Bison 1800", "Blast", "Lowline", "Montagne"],
+   "confirmed": true,
+   "note": "Sheriff green (Leonard County)."
+  },
+  {
+   "colour": "lime",
+   "layers": {
+    "1": "191948e6",
+    "2": "642d30a9",
+    "3": "c3f51c6f",
+    "4": "28e5ea1d"
+   },
+   "seen_on_copied_cars": ["Pumper"],
+   "confirmed": true,
+   "note": "Fire trucks (with bright red)."
+  },
+  {
+   "colour": "sage_green",
+   "layers": {
+    "1": "05a3b9be",
+    "2": "a18e9c98",
+    "3": "d59e8de7",
+    "4": "cc5273fb"
+   },
+   "seen_on_copied_cars": ["'19 Buffalo"],
+   "confirmed": true,
+   "note": "Seen on a '19 Buffalo."
+  },
+  {
+   "colour": "spinnaker_blue",
+   "layers": {
+    "1": "f2fce65a",
+    "2": "7999e0ff",
+    "3": "4a253578",
+    "4": "ded80727"
+   },
+   "seen_on_copied_cars": [],
+   "confirmed": false,
+   "note": "Not seen on a car yet; the name hashes to a code in the game's colour patterns."
+  }
+ ],
+ "department_paints_used_on_our_server": [
+  {
+   "department": "Leonida Highway Patrol",
+   "department_id": "lhp",
+   "colour": "Black",
+   "parts": [
+    {"slot": "fdb508cb", "slot_name": "paint1_colour", "item": "cd483452", "item_name": "cmn_paint1_colour_black"},
+    {"slot": "96853611", "slot_name": "paint2_colour", "item": "7d72166d", "item_name": "cmn_paint2_colour_black"},
+    {"slot": "5a3d8325", "slot_name": "paint3_colour", "item": "82b443e2", "item_name": "cmn_paint3_colour_black"},
+    {"slot": "32a87bf6", "slot_name": null, "item": "f9fd95f8", "item_name": null}
+   ]
+  },
+  {
+   "department": "N.O.O.S.E.",
+   "department_id": "noose",
+   "colour": "Black",
+   "parts": [
+    {"slot": "fdb508cb", "slot_name": "paint1_colour", "item": "cd483452", "item_name": "cmn_paint1_colour_black"},
+    {"slot": "96853611", "slot_name": "paint2_colour", "item": "7d72166d", "item_name": "cmn_paint2_colour_black"},
+    {"slot": "5a3d8325", "slot_name": "paint3_colour", "item": "82b443e2", "item_name": "cmn_paint3_colour_black"},
+    {"slot": "32a87bf6", "slot_name": null, "item": "f9fd95f8", "item_name": null}
+   ]
+  },
+  {
+   "department": "Vice Beach Police",
+   "department_id": "vbpd",
+   "colour": "Black",
+   "parts": [
+    {"slot": "fdb508cb", "slot_name": "paint1_colour", "item": "cd483452", "item_name": "cmn_paint1_colour_black"},
+    {"slot": "96853611", "slot_name": "paint2_colour", "item": "7d72166d", "item_name": "cmn_paint2_colour_black"},
+    {"slot": "5a3d8325", "slot_name": "paint3_colour", "item": "82b443e2", "item_name": "cmn_paint3_colour_black"},
+    {"slot": "32a87bf6", "slot_name": null, "item": "f9fd95f8", "item_name": null}
+   ]
+  }
+ ],
+ "verified_combinations": {
+  "white (off_white)": ["07446f7b", "5efdceed", "f124d5aa"],
+  "black": ["cd483452", "7d72166d", "82b443e2", "f9fd95f8"],
+  "sheriff green (read off a Leonard County car)": ["13ac6127", "5efdceed", "6e0a9b3e", "beeaae72"]
+ },
+ "does_not_work": ["exterior_paint1_colour_* items: fitting exterior_paint1_colour_black on white patrol cars left them white.", "No item is known that sets the finish (gloss, satin, matte).", "A build's own body paint wins over a colour fitted after it on the same layer: take the old colour item off first."]
+}

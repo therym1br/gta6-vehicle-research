@@ -1,0 +1,23 @@
+name: Data check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Search index is up to date
+        run: |
+          python tools/build_index.py
+          git diff --exit-code data/search-index.json || (echo "::error::Run python tools/build_index.py and commit data/search-index.json" && exit 1)
+      - name: Check the data and the write-ups
+        run: python tools/check.py

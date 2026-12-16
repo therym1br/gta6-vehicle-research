@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA VI vehicle research: search</title>
+<meta name="description" content="Search GTA VI vehicle part names, paint colours, copied police cars and SixM test results. Open data, MIT licence.">
+<link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GTA VI vehicle research</h1>
+    <p class="lede">Part names, paint colours, real police and EMS cars copied part by part, and which of the game's
+      police presets work in SixM. Open data under the MIT licence, by <a href="https://github.com/therym1br">Rym1br</a>.</p>
+    <nav>
+      <a href="https://github.com/therym1br/gta6-vehicle-research">Repository</a>
+      <a href="https://github.com/therym1br/gta6-vehicle-research/tree/main/findings">Findings</a>
+      <a href="https://github.com/therym1br/gta6-vehicle-research/tree/main/data">Data files</a>
+      <a href="https://github.com/therym1br/gta6-vehicle-research/blob/main/CONTRIBUTING.md">Add a finding</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <label class="search" for="q">
+    <span class="sr">Search</span>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" autofocus
+      placeholder="Search a name, a code (07446f7b), a car, a department…">
+  </label>
+  <div id="types" class="types" role="group" aria-label="Show only"></div>
+  <div id="hash" class="hash" hidden></div>
+  <p id="count" class="count" aria-live="polite">Loading…</p>
+  <ol id="results" class="results"></ol>
+  <button id="more" class="more" hidden>Show more</button>
+</main>
+<footer class="wrap">
+  <p>Codes are the game's name hashes (joaat of the lower-case name). Type any name to see its code.
+    Some names come from <a href="https://github.com/NotHGM/gta6-hash-database">NotHGM's gta6-hash-database</a> (MIT), marked on each.
+    Not affiliated with Rockstar Games or Take-Two. <a href="https://github.com/therym1br/gta6-vehicle-research/blob/main/LICENSE">MIT licence</a>.</p>
+</footer>
+<script src="site/app.js"></script>
+</body>
+</html>

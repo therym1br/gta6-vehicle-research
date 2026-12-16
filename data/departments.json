@@ -1,0 +1,95 @@
+{
+ "source": "https://github.com/therym1br/gta6-vehicle-research",
+ "license": "MIT",
+ "game": "PC 1.0, seen through SixM client build 192",
+ "departments": [
+  {
+   "id": "vcpd",
+   "name": "Vice City Police"
+  },
+  {
+   "id": "vbpd",
+   "name": "Vice Beach Police"
+  },
+  {
+   "id": "vdpd",
+   "name": "Vice-Dale Police"
+  },
+  {
+   "id": "belville",
+   "name": "Belville Police"
+  },
+  {
+   "id": "capri",
+   "name": "City of Capri Police"
+  },
+  {
+   "id": "waning",
+   "name": "Waning Sands Police"
+  },
+  {
+   "id": "ambrosia",
+   "name": "Ambrosia Police"
+  },
+  {
+   "id": "watson",
+   "name": "Watson Bay Police"
+  },
+  {
+   "id": "keylento",
+   "name": "Key Lento Police"
+  },
+  {
+   "id": "gellhorn",
+   "name": "Port Gellhorn Police"
+  },
+  {
+   "id": "hamlet",
+   "name": "Hamlet Police"
+  },
+  {
+   "id": "lhp",
+   "name": "Leonida Highway Patrol"
+  },
+  {
+   "id": "leonard",
+   "name": "Leonard County Sheriff"
+  },
+  {
+   "id": "lummox",
+   "name": "Lummox County Sheriff"
+  },
+  {
+   "id": "mariana",
+   "name": "Mariana County Sheriff"
+  },
+  {
+   "id": "kelly",
+   "name": "Kelly County Sheriff"
+  },
+  {
+   "id": "wildlife",
+   "name": "Wildlife Conservation"
+  },
+  {
+   "id": "coastguard",
+   "name": "National Coast Guard"
+  },
+  {
+   "id": "noose",
+   "name": "N.O.O.S.E."
+  },
+  {
+   "id": "doj",
+   "name": "Dept. of Justice"
+  },
+  {
+   "id": "~fire",
+   "name": "Fire & EMS"
+  },
+  {
+   "id": "~other",
+   "name": "Other (taxis, civilian)"
+  }
+ ]
+}

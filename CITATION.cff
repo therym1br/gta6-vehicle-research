@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "GTA VI vehicle research"
+message: "If you use this data, please credit it as below (the MIT licence asks you to keep the copyright notice)."
+type: dataset
+authors:
+  - alias: "Rym1br"
+    website: "https://github.com/therym1br"
+repository-code: "https://github.com/therym1br/gta6-vehicle-research"
+url: "https://therym1br.github.io/gta6-vehicle-research/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - gta6
+  - gta-vi
+  - sixm
+  - modding
+  - joaat
+  - vehicle-mods
+  - police

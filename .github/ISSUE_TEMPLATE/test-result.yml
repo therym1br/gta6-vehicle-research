@@ -1,0 +1,31 @@
+name: Test result
+description: A preset, livery or car you tried in game, and what happened.
+labels: ["new finding", "test result"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What you spawned
+      description: The model, and the preset or copy (its code if you have it).
+    validations:
+      required: true
+  - type: input
+    id: department
+    attributes:
+      label: Department
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Did it look right?
+      options: ["yes", "no", "broken (invisible, crashed...)"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: What was wrong, or what you did to fix it
+  - type: input
+    id: build
+    attributes:
+      label: Game and SixM build
+      placeholder: PC 1.0, SixM 192

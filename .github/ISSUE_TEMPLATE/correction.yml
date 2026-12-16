@@ -1,0 +1,17 @@
+name: Correction
+description: Something in the data or findings is wrong.
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and row, code, or page.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and how you know
+    validations:
+      required: true

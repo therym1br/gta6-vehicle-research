@@ -1,0 +1,179 @@
+{
+ "source": "https://github.com/therym1br/gta6-vehicle-research",
+ "license": "MIT",
+ "game": "PC 1.0, seen through SixM client build 192",
+ "about": "Each car carries wear items in wear_* slots: cmn_wearstate_<part>_clean and the car's own <model>_<condition>. A car copied off the street brings its dirt and rust with it; fit the clean items to get a clean car.",
+ "wear_slots": {
+  "wear_bodywork": "fde34ad2",
+  "wear_engine": "2a69584d",
+  "wear_exhaust": "082beb2b",
+  "wear_interior": "542b6530",
+  "wear_tires": "2c29ea96",
+  "wear_truckbed": "582e3d32",
+  "wear_wheels": "369585aa"
+ },
+ "clean_items": {
+  "cmn_wearstate_bodywork_clean": "0baf33d1",
+  "cmn_wearstate_wheels_clean": "94b4b4bc",
+  "cmn_wearstate_tires_clean": "94dd81f3",
+  "cmn_wearstate_engine_clean": "f9c270bb",
+  "cmn_wearstate_interior_clean": "1296d630",
+  "cmn_wearstate_exhaust_clean": "1dfb7dd6"
+ },
+ "conditions_by_model": {
+  "ambulance": {
+   "clean": "8ebf34b6",
+   "used": "96816547",
+   "worn": "99e6eae7",
+   "tarnished": "aa47bdc6",
+   "rusty": "459f25b1"
+  },
+  "ambulance2": {
+   "clean": "d51f1a81",
+   "used": "d2900596",
+   "worn": "f3fe3380",
+   "tarnished": "5253c727",
+   "rusty": "ec95c323"
+  },
+  "bison1800": {
+   "clean": "d802e71b",
+   "used": "a33af9fc",
+   "worn": "02f7f2c8",
+   "tarnished": "c0df4949",
+   "rusty": "c2517070"
+  },
+  "blast": {
+   "clean": "eb14f36f",
+   "used": "b291c352",
+   "worn": "030df90f",
+   "tarnished": "71a2e0c6",
+   "rusty": "02b9cb97"
+  },
+  "buffalo": {
+   "clean": "900ae698",
+   "used": "6c4257d8",
+   "worn": "44c608fd",
+   "tarnished": "20dbb9a8",
+   "rusty": "4e077baf"
+  },
+  "buffalo6": {
+   "clean": "dc5ef0f9",
+   "used": "c3a559bd",
+   "worn": "2241a4cb",
+   "tarnished": "40831c19",
+   "rusty": "24305bb7"
+  },
+  "burrito": {
+   "clean": "e5ca4d3f",
+   "used": "948adc9d",
+   "worn": "8ba9e4f2",
+   "tarnished": "a94f1f0a",
+   "rusty": "22b44452"
+  },
+  "coquette": {
+   "clean": "caf7ef77",
+   "used": "951fa4ca",
+   "worn": "31827498",
+   "tarnished": "cd2f9e75",
+   "rusty": "b205b2cd"
+  },
+  "coquette4": {
+   "clean": "8cb8b9e3",
+   "used": "22b18a2d",
+   "worn": "d092c93d",
+   "tarnished": "55444672",
+   "rusty": "cfefdd9c"
+  },
+  "firetruk2": {
+   "clean": "baa0b3fe",
+   "used": "21750cbe",
+   "worn": "83558ba1",
+   "tarnished": "2ab1f45c",
+   "rusty": "fb7b62c3"
+  },
+  "gauntlet4": {
+   "clean": "5792b1b0",
+   "used": "91699919",
+   "worn": "f8520790",
+   "tarnished": "b9900985",
+   "rusty": "f4eba5cd"
+  },
+  "granger": {
+   "clean": "e05705bb",
+   "used": "669cc04f",
+   "worn": "7925c5d5",
+   "tarnished": "6eeb86c9",
+   "rusty": "d5162871"
+  },
+  "landstalker2": {
+   "clean": "8ab21293",
+   "used": "f15f768e",
+   "worn": "ac62dec7",
+   "tarnished": "b07b4d09",
+   "rusty": "02c25fbf"
+  },
+  "lowline": {
+   "clean": "fea21de0",
+   "used": "0511bcfe",
+   "worn": "73eafff0",
+   "tarnished": "ada8fe4d",
+   "rusty": "4be29483"
+  },
+  "minivan": {
+   "clean": "6e055f83",
+   "used": "7aef997f",
+   "worn": "67d4d2fb",
+   "tarnished": "bfcf1de2",
+   "rusty": "e74bd039"
+  },
+  "montagne": {
+   "clean": "41accbac",
+   "used": "cc41394b",
+   "worn": "a7de38c6",
+   "tarnished": "08221307",
+   "rusty": "51484a24"
+  },
+  "montagnexl": {
+   "clean": "81963ee1",
+   "used": "1eb38ca1",
+   "worn": "f3b5510c",
+   "tarnished": "b54973be",
+   "rusty": "da761a1a"
+  },
+  "riot": {
+   "clean": "bb8e058f",
+   "used": "3cdc0da0",
+   "worn": "1dde21a9",
+   "tarnished": "f9f20ad5",
+   "rusty": "d699f77a"
+  },
+  "shuttle": {
+   "clean": "32bc69ad",
+   "used": "15b68119",
+   "worn": "68b53afc",
+   "tarnished": "e151eda4",
+   "rusty": "a8a1c87b"
+  },
+  "stanierg2": {
+   "clean": "b826d2b6",
+   "used": "555839f5",
+   "worn": "ba3910fe",
+   "tarnished": "2d8e0802",
+   "rusty": "cde76d31"
+  },
+  "stockade": {
+   "clean": "aac2c32d",
+   "used": "14a0bb1a",
+   "worn": "ec603af6",
+   "tarnished": "50d3d3ef",
+   "rusty": "2e374334"
+  },
+  "tempesta": {
+   "clean": "155194b1",
+   "used": "591adbac",
+   "worn": "9d6e7bde",
+   "tarnished": "330f58ff",
+   "rusty": "c3ed1ee9"
+  }
+ }
+}

@@ -1,0 +1,337 @@
+hash	name	kind	source	evidence
+d51f1a81	ambulance2_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance.
+ea47bae8	ambulance2_reflector_body1	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+41f8141b	ambulance2_reflector_bumr1	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+ec95c323	ambulance2_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance.
+5253c727	ambulance2_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance.
+d2900596	ambulance2_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance.
+f3fe3380	ambulance2_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance.
+8ebf34b6	ambulance_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance (other).
+c6dd7028	ambulance_dmg_grill_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+06498244	ambulance_dmg_wing_lf_04	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+459f25b1	ambulance_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance (other).
+aa47bdc6	ambulance_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance (other).
+96816547	ambulance_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance (other).
+99e6eae7	ambulance_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Ambulance (other).
+bafb94a5	bison1800_bonnet_badge	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+522493f8	bison1800_bullbar_heavy_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+77114498	bison1800_bumr_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+d802e71b	bison1800_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Bison 1800.
+c2517070	bison1800_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Bison 1800.
+c0df4949	bison1800_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Bison 1800.
+19b16147	bison1800_towbar_offr_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+a33af9fc	bison1800_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Bison 1800.
+02f7f2c8	bison1800_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Bison 1800.
+eb14f36f	blast_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Blast.
+02b9cb97	blast_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Blast.
+71a2e0c6	blast_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Blast.
+b291c352	blast_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Blast.
+030df90f	blast_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Blast.
+615dd057	brakedisc_sport_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+752077dc	brakedisc_sport_002	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+abafccff	brakedisc_std_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+96959320	buffalo6_bullbar_light_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+dc5ef0f9	buffalo6_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '19 Buffalo.
+24305bb7	buffalo6_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '19 Buffalo.
+40831c19	buffalo6_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '19 Buffalo.
+c3a559bd	buffalo6_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '19 Buffalo.
+2241a4cb	buffalo6_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '19 Buffalo.
+900ae698	buffalo_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '07 Buffalo.
+4e077baf	buffalo_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '07 Buffalo.
+20dbb9a8	buffalo_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '07 Buffalo.
+6c4257d8	buffalo_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '07 Buffalo.
+44c608fd	buffalo_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '07 Buffalo.
+e5ca4d3f	burrito_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Burrito.
+22b44452	burrito_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Burrito.
+a94f1f0a	burrito_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Burrito.
+948adc9d	burrito_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Burrito.
+8ba9e4f2	burrito_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Burrito.
+b980334c	caliper_2pot_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+ae79a167	caliper_2pot_stock	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+fb34bc59	caliper_4pot_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+e60939ae	caliper_6pot_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+9b93e348	cmn_aerial_taxi_v_01a	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+cd483452	cmn_paint1_colour_black	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on '19 Buffalo, Granger, Montagne, Riot, Stanier G2 and 1 more. The same colour's layer 2, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+28fca27b	cmn_paint1_colour_bright_red	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Pumper. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+13ac6127	cmn_paint1_colour_dark_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Bison 1800, Blast, Lowline, Montagne. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+0ea55bbc	cmn_paint1_colour_frost_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Ambulance. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+191948e6	cmn_paint1_colour_lime	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Pumper. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+07446f7b	cmn_paint1_colour_off_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Ambulance, Ambulance (other), Bison 1800, Burrito, Coquette D10 and 4 more. The same colour's layer 2, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+75c3687d	cmn_paint1_colour_off_white2	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on '19 Buffalo, '99 Stockade, Blast, Coquette D10, Gauntlet Hellfire and 2 more. The same colour's layer 2, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+3faff71e	cmn_paint1_colour_red	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+05a3b9be	cmn_paint1_colour_sage_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on '19 Buffalo. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+f2fce65a	cmn_paint1_colour_spinnaker_blue	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+79b22037	cmn_paint1_colour_taxi_yellow	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on Granger, Minivan. The same colour's layer 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+7607d92b	cmn_paint1_colour_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint1_colour, on '19 Buffalo, Ambulance, Riot. The same colour's layer 2, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+7d72166d	cmn_paint2_colour_black	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on Granger, Montagne, Riot, Stanier G2, Tempesta. The same colour's layer 1, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+7f7b63bb	cmn_paint2_colour_bright_red	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Pumper. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+ed4073a9	cmn_paint2_colour_dark_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Blast. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+a9b1bc70	cmn_paint2_colour_frost_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Ambulance. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+642d30a9	cmn_paint2_colour_lime	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Pumper. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+5efdceed	cmn_paint2_colour_off_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Ambulance, Ambulance (other), Bison 1800, Burrito, Coquette D10 and 4 more. The same colour's layer 1, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+117a52a4	cmn_paint2_colour_off_white2	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on '19 Buffalo, '99 Stockade, Blast, Coquette D10, Gauntlet Hellfire and 2 more. The same colour's layer 1, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+a0789ad9	cmn_paint2_colour_red	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+a18e9c98	cmn_paint2_colour_sage_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on '19 Buffalo. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+7999e0ff	cmn_paint2_colour_spinnaker_blue	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+faa46813	cmn_paint2_colour_taxi_yellow	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on Granger, Minivan. The same colour's layer 1 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+9f1b818e	cmn_paint2_colour_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint2_colour, on '19 Buffalo, Ambulance, Riot. The same colour's layer 1, 3 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+82b443e2	cmn_paint3_colour_black	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on Granger, Montagne, Riot, Stanier G2, Tempesta. The same colour's layer 1, 2 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+1207b54a	cmn_paint3_colour_bright_red	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Pumper. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+6e0a9b3e	cmn_paint3_colour_dark_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Bison 1800, Blast, Lowline, Montagne. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+deb43b7a	cmn_paint3_colour_frost_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Ambulance. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+c3f51c6f	cmn_paint3_colour_lime	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Pumper. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+f124d5aa	cmn_paint3_colour_off_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Ambulance, Ambulance (other), Bison 1800, Burrito, Coquette D10 and 4 more. The same colour's layer 1, 2 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+a5bd4c5d	cmn_paint3_colour_off_white2	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on '19 Buffalo, '99 Stockade, Blast, Coquette D10, Gauntlet Hellfire and 2 more. The same colour's layer 1, 2 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+38e0f8b0	cmn_paint3_colour_red	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+d59e8de7	cmn_paint3_colour_sage_green	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on '19 Buffalo. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+4a253578	cmn_paint3_colour_spinnaker_blue	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+6f3318e6	cmn_paint3_colour_taxi_yellow	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on Granger, Minivan. The same colour's layer 1 and 2 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+87df3c39	cmn_paint3_colour_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint3_colour, on '19 Buffalo, Ambulance, Riot. The same colour's layer 1, 2 and 4 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+b6831b62	cmn_paint4_colour_black	item	Rym1br (own research)	Guessed from the game's naming patterns and kept because its joaat hash is a code read off a real car.
+a309167c	cmn_paint4_colour_bright_red	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+df8e08b5	cmn_paint4_colour_dark_green	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+7dbda4af	cmn_paint4_colour_frost_white	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+28e5ea1d	cmn_paint4_colour_lime	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+3de3284b	cmn_paint4_colour_off_white	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on Bison 1800, Montagne. The same colour's layer 1, 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+fa315f54	cmn_paint4_colour_off_white2	item	Rym1br (own research)	Vehicle mod item in the game's police builds, on '99 Stockade, Landstalker XL. The same colour's layer 1, 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+88ecaf9e	cmn_paint4_colour_red	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+cc5273fb	cmn_paint4_colour_sage_green	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+ded80727	cmn_paint4_colour_spinnaker_blue	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+f249d33a	cmn_paint4_colour_taxi_yellow	item	Rym1br (own research)	Paint colour pattern cmn_paint<layer>_colour_<colour> (layers 1-3 body, 4 trim).
+f53403d1	cmn_paint4_colour_white	item	Rym1br (own research)	Vehicle mod item read off real cars with car.looks(), in slot paint4_colour, on Ambulance, Riot. The same colour's layer 1, 2 and 3 items sit on the same cars, each in its own slot: the pattern cmn_paint<layer>_colour_<colour> fits every layer.
+d8882d17	cmn_paint4_specular_black	item	Rym1br (own research)	Guessed from the game's naming patterns and kept because its joaat hash is a code read off a real car.
+94c04466	cmn_paint4_type_gloss	item	Rym1br (own research)	Guessed from the game's naming patterns and kept because its joaat hash is a code read off a real car.
+9438ce08	cmn_paint4_type_metallic	item	Rym1br (own research)	Guessed from the game's naming patterns and kept because its joaat hash is a code read off a real car.
+40637ecb	cmn_respray_brake_caliper_painted_red	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+81c0c69b	cmn_respray_eng_exh_tips_metal_chrome	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+cf5fdafc	cmn_respray_ext_bedliner_coated_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8f6c99f0	cmn_respray_ext_bonnet_paint1	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+857eb2e8	cmn_respray_ext_bumper_f_metal_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+cd31f242	cmn_respray_ext_bumper_f_metal_chrome	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+c0e8e684	cmn_respray_ext_bumper_r_metal_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+adcbf604	cmn_respray_ext_bumper_r_metal_chrome	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+74cae11c	cmn_respray_ext_mirrors_metal_chrome	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+dc67eca1	cmn_respray_ext_trim1_metal_chrome	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+af1f7f10	cmn_respray_int_swatch1_colour_pure_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+bbcb332c	cmn_respray_int_swatch4_colour_pure_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+bbde1e93	cmn_respray_wheel_rim2_colour_black	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+24d289d8	cmn_respray_wheel_rim2_type_gloss	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+5d95d924	cmn_siren_roofbar1_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+b7ec0dd7	cmn_siren_roofbar1_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+e858eeb0	cmn_siren_roofbar1_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+2d16f82b	cmn_siren_roofbar1_05	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+0baf33d1	cmn_wearstate_bodywork_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+f9c270bb	cmn_wearstate_engine_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+1dfb7dd6	cmn_wearstate_exhaust_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+1296d630	cmn_wearstate_interior_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+94dd81f3	cmn_wearstate_tires_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+94b4b4bc	cmn_wearstate_wheels_clean	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8cb8b9e3	coquette4_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette D10.
+cfefdd9c	coquette4_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette D10.
+55444672	coquette4_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette D10.
+22b18a2d	coquette4_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette D10.
+d092c93d	coquette4_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette D10.
+caf7ef77	coquette_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette.
+e30ac6ce	coquette_roof_stock	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+b205b2cd	coquette_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette.
+cd2f9e75	coquette_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette.
+951fa4ca	coquette_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette.
+31827498	coquette_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Coquette.
+baa0b3fe	firetruk2_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Pumper.
+fb7b62c3	firetruk2_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Pumper.
+2ab1f45c	firetruk2_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Pumper.
+21750cbe	firetruk2_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Pumper.
+83558ba1	firetruk2_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Pumper.
+f6f10845	front_rear_lplate_leo_modern_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+56e03ad1	gauntlet4_bullbar_light_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+5792b1b0	gauntlet4_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Gauntlet Hellfire.
+f4eba5cd	gauntlet4_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Gauntlet Hellfire.
+b9900985	gauntlet4_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Gauntlet Hellfire.
+91699919	gauntlet4_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Gauntlet Hellfire.
+f8520790	gauntlet4_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Gauntlet Hellfire.
+e05705bb	granger_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Granger.
+d5162871	granger_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Granger.
+6eeb86c9	granger_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Granger.
+669cc04f	granger_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Granger.
+7925c5d5	granger_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Granger.
+33a80df0	landstalker2_bullbar_heavy_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8ab21293	landstalker2_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Landstalker XL.
+d9610e9b	landstalker2_pol_cargo_partition_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+02c25fbf	landstalker2_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Landstalker XL.
+b07b4d09	landstalker2_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Landstalker XL.
+f15f768e	landstalker2_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Landstalker XL.
+ac62dec7	landstalker2_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Landstalker XL.
+b4172a23	lowline_bullbar_light_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+fea21de0	lowline_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Lowline.
+4be29483	lowline_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Lowline.
+ada8fe4d	lowline_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Lowline.
+0511bcfe	lowline_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Lowline.
+73eafff0	lowline_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Lowline.
+00d34c67	lplate_mount01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+6cfddd3e	military_tracker	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+9c6753fd	minivan_adboard_taxi_v_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+6e055f83	minivan_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Minivan.
+e74bd039	minivan_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Minivan.
+bfcf1de2	minivan_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Minivan.
+7aef997f	minivan_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Minivan.
+67d4d2fb	minivan_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Minivan.
+eb30aafb	montagne_bullbar_heavy_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+41accbac	montagne_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne.
+ae17f492	montagne_pol_cargo_partition_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+009a9996	montagne_pol_cargo_partition_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+51484a24	montagne_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne.
+08221307	montagne_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne.
+cc41394b	montagne_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne.
+a7de38c6	montagne_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne.
+81963ee1	montagnexl_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne XL.
+da761a1a	montagnexl_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne XL.
+b54973be	montagnexl_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne XL.
+1eb38ca1	montagnexl_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne XL.
+f3b5510c	montagnexl_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Montagne XL.
+3074256e	rim_highend_010	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+b22ceef5	rim_quad_004	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+abb1e036	rim_serv911_01	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+9f2e474b	rim_serv911_02	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+ad78e3e0	rim_serv911_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+82a28e34	rim_serv911_04	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+e5bd33d5	rim_truck_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+cff0083b	rim_truck_002	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+eba7bfa6	rim_truck_003	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+d559930a	rim_truck_004	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8e878567	rim_truck_005	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+92cb5879	rim_uni_10_alloy_010	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+79b5264d	rim_uni_10_alloy_013	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+cf256108	rim_uni_10_sports_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+1864f386	rim_uni_10_sports_005	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+aeeeb53e	rim_uni_10_suv_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+bb8e058f	riot_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Riot.
+d699f77a	riot_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Riot.
+f9f20ad5	riot_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Riot.
+3cdc0da0	riot_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Riot.
+1dde21a9	riot_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Riot.
+32bc69ad	shuttle_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Shuttle.
+a8a1c87b	shuttle_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Shuttle.
+e151eda4	shuttle_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Shuttle.
+15b68119	shuttle_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Shuttle.
+68b53afc	shuttle_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Shuttle.
+d59c6ac4	stanierg2_bullbar_light_03	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+b826d2b6	stanierg2_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Stanier G2.
+cde76d31	stanierg2_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Stanier G2.
+2d8e0802	stanierg2_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Stanier G2.
+555839f5	stanierg2_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Stanier G2.
+ba3910fe	stanierg2_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Stanier G2.
+aac2c32d	stockade_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '99 Stockade.
+2e374334	stockade_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '99 Stockade.
+50d3d3ef	stockade_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '99 Stockade.
+14a0bb1a	stockade_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '99 Stockade.
+ec603af6	stockade_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the '99 Stockade.
+155194b1	tempesta_clean	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Tempesta.
+c3ed1ee9	tempesta_rusty	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Tempesta.
+330f58ff	tempesta_tarnished	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Tempesta.
+591adbac	tempesta_used	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Tempesta.
+9d6e7bde	tempesta_worn	item	Rym1br (own research)	Condition pattern <model>_<clean|used|worn|tarnished|rusty>, for the Tempesta.
+56544852	tyre_car_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+e00aa295	tyre_lowpro_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+a70104d4	tyre_offroad_002	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+9cd63c42	tyre_quad_american_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8f161808	tyre_track_002	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+56da48e9	tyre_truck_001	item	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+ee6777a4	aerials	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+02c719ad	alarm	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+3f7f3587	badges	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+76694229	body_armour	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+659da09b	bonnet	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+814a6407	brakediscs	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it; it holds brakedisc_sport_001, brakedisc_std_001).
+ee557cc2	brakediscs_rear	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+635872aa	bullbar_extras	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it).
+7057084c	bullbars	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (5 items seen in it; it holds bison1800_bullbar_heavy_02, buffalo6_bullbar_light_03, lowline_bullbar_light_03).
+8d48fd33	bumper_r	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+5405652c	bumper_r_accessories	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it; it holds ambulance2_reflector_bumr1).
+f225a922	cargo	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+d418625e	chassis	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+18824e6b	dirt	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+1324c9da	engine	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+f7df3bd4	grill	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+3e34681f	horn	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+216993ea	interior	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+d628c6ad	interior_accessories	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it; it holds montagne_pol_cargo_partition_01, montagne_pol_cargo_partition_02).
+de13880b	interior_boot	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+08c08bc7	interior_dashcam	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+41842dc9	interior_extras	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+805d8f10	livery	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+673756c7	livery_roof	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+fdb508cb	paint1_colour	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+ace68306	paint1_specular	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+96853611	paint2_colour	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+7f520968	paint2_specular	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+5a3d8325	paint3_colour	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+05271c29	paint3_specular	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (10 items seen in it).
+e2a9482f	paint4_colour	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+68dbe4f2	paint4_specular	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+6791dbb5	paint4_type	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it; it holds cmn_paint4_type_metallic).
+e6190438	plate_base	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it; it holds lplate_mount01).
+a239ac32	plate_front_rear	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds front_rear_lplate_leo_modern_01).
+3932473b	plate_reader	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it).
+a622a940	plate_text	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8a28644c	police_scanner	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+6e24e5b7	radio	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+58ebcb76	respray_chs_frame	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+562e47cd	respray_chs_fuel_tank	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+59f17af5	respray_eng_cables	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+8be1dc83	respray_eng_cover	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+a4148d12	respray_eng_exh_tips	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it; it holds cmn_respray_eng_exh_tips_metal_chrome).
+341c88ca	respray_ext_badge	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+228a800e	respray_ext_badge2	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+07fd5385	respray_ext_bodyshell	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+ad04b881	respray_ext_bonnet	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it; it holds cmn_respray_ext_bonnet_paint1).
+8de64860	respray_ext_boot	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+5d7b0c1c	respray_ext_bullbars	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+0c11ae5a	respray_ext_bumper_f	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it; it holds cmn_respray_ext_bumper_f_metal_chrome).
+18ec47fb	respray_ext_bumper_r	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_respray_ext_bumper_r_metal_black, cmn_respray_ext_bumper_r_metal_chrome).
+40f88895	respray_ext_diffuser	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+df2c750a	respray_ext_fuelcap	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+24ca341c	respray_ext_grill	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it).
+0d18aab9	respray_ext_mirrors	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it; it holds cmn_respray_ext_mirrors_metal_chrome).
+138dff3f	respray_ext_roof	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+52db7bf0	respray_ext_skirts	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+3125cf57	respray_ext_splitter_f	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+2d2757fb	respray_ext_trim1	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_respray_ext_trim1_metal_chrome).
+36b46b15	respray_ext_trim2	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+34396d26	respray_int_doorcard	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+10d5fcf9	respray_int_roof_lining	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it).
+690dc8ad	respray_int_shifter_top	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+578961cd	respray_int_steering	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+25a87527	respray_int_stitching	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (11 items seen in it).
+f9391309	respray_int_trim1	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it).
+1713bfaf	respray_wheel_brake_caliper	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+5fbd8e4d	rims	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (13 items seen in it; it holds rim_quad_004, rim_serv911_01, rim_serv911_02).
+bc96a7e5	roof	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+6e5e9918	roof_extras	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+a3f3538a	searchlight	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+31168094	sign_mesh	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+290f4879	sirens_ext	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+f1ea1f74	sirens_ext2	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+42a54ba9	sirens_ext_bumper_r	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+c8027e7e	sirens_ext_grill	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (2 items seen in it).
+aaca74e4	sirens_ext_skirts	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+89ff4acf	sirens_interior	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+3b15e7e2	sirens_roofbar1	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it; it holds cmn_siren_roofbar1_01, cmn_siren_roofbar1_02, cmn_siren_roofbar1_05).
+3dafd9ee	sirens_roofbar1_extras	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+a0e3ab7f	skirts	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+8d608ff1	towing	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+8c570222	tracker	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+03bc4fb4	transmission	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+1c9dd6fe	truckbed	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+86795afc	truckbed_accessories	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (1 items seen in it).
+4240f27e	tw5_05_ffd_1_gf1	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+85be39be	tyres	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+75939b79	wear	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).
+fde34ad2	wear_bodywork	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_wearstate_bodywork_clean).
+2a69584d	wear_engine	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_wearstate_engine_clean).
+082beb2b	wear_exhaust	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_wearstate_exhaust_clean).
+542b6530	wear_interior	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_wearstate_interior_clean).
+2c29ea96	wear_tires	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (3 items seen in it; it holds cmn_wearstate_tires_clean).
+582e3d32	wear_truckbed	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it).
+369585aa	wear_wheels	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (4 items seen in it; it holds cmn_wearstate_wheels_clean).
+39d5e253	wheel_rim_size	slot	Rym1br (own research)	Vehicle mod slot read off real cars with car.looks() (6 items seen in it).
+15c4ca9b	wing_l	slot	NotHGM/gta6-hash-database (MIT)	Name from the hash database; the code was read off a real car (see street-copies).

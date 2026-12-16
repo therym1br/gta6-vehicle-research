@@ -1,0 +1,34 @@
+name: New name or code
+description: A name for a code, or a code seen on a car.
+labels: ["new finding", "names"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Code
+      description: 8 hex digits, as car.looks() gives it.
+      placeholder: 32a87bf6
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The name whose joaat hash is the code (python tools/joaat.py <name> to check).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Slot or item?
+      options: [item, slot, not sure]
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Which car(s), which slot it sat in, what pattern the name fits.
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Game and SixM build
+      placeholder: PC 1.0, SixM 192
