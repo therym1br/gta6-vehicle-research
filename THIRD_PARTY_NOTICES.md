@@ -31,6 +31,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Kerosene (MIT)
+
+The `name` and `category` values in `data/street-log/*.csv` come from the vehicle list of
+https://github.com/ACDevkit/Kerosene. MIT licence, Copyright (c) 2026 ACDevkit and the Kerosene contributors
+(https://github.com/ACDevkit/Kerosene, https://kerosene.gg). Its permission notice is the same MIT text as above.
+
 ## Not included, on purpose
 
 These are great resources we learned from, but their licences don't allow putting their data in an MIT repository,

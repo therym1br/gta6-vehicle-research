@@ -22,6 +22,7 @@ By **Rym1br**. Free to use under the [MIT licence](LICENSE): keep the copyright 
 | [`data/street-copies.json`](data/street-copies.json) | 42 real police, sheriff, fire, EMS and taxi vehicles copied off the street: every part (5,901). Also as [`street-copies-parts.csv`](data/street-copies-parts.csv). |
 | [`data/police-presets-in-sixm.json`](data/police-presets-in-sixm.json) | 298 in-game test results, re-checked after fixing: the game's police presets in 22 departments, what worked, what didn't and why. Also as [`.csv`](data/police-presets-in-sixm.csv). |
 | [`data/departments.json`](data/departments.json) | The departments, as the game names them. |
+| [`data/street-log/`](data/street-log) | **One-off test run, not maintained.** What the game's traffic spawned on a few drives: 146 models, 1,501 builds, 1,313 paint combinations. [Read this first](findings/street-log.md). |
 | [`findings/`](findings) | The write-ups: what we found and how. |
 
 ## The short version

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added `data/street-log/`: a one-off log of what the game's traffic spawned on a few drives (146 models, 1,501 builds,
+  1,313 paint combinations, spawn spots). Run out of curiosity and to test a logger; it won't be run again or updated.
+
 ## 1.1.0 (16 Dec 2026)
 
 The re-check.

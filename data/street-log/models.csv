@@ -1,0 +1,147 @@
+model,name,category,builds,paint_combinations,sightings
+8ea8fc103c513f9a,Eboost,Motorcycles & Bicycles,1,0,90
+bf0a70c52349c98f,Stanierg2,Coupes & Sedans,18,10,46
+f6a2671db763f034,Allander,SUVs & Pickups,39,38,36
+efbde46d13a6e565,Boxville,Vans & Buses,49,20,34
+006fb8715d528cae,Buffalo6,Coupes & Sedans,9,8,32
+f2126b1fe8e6e83c,Raiden,Coupes & Sedans,40,38,31
+2e0b7176d1978a5c,Dubsta,SUVs & Pickups,36,32,31
+98df87f7f6f8963d,Reblagts,SUVs & Pickups,29,29,31
+da58f0e6efc40711,Animus,Coupes & Sedans,42,42,30
+b30f87fe30ca5ac0,Willard,Coupes & Sedans,40,39,30
+bcaf15c845737bdd,Vivanite,Vans & Buses,32,30,30
+973e6181f0d879dd,Tailgater2,Coupes & Sedans,34,34,29
+ac66da55bed1eb5f,Baller2,SUVs & Pickups,29,27,29
+d955dff62d34d472,Meritlx,Coupes & Sedans,27,27,28
+a4e829b7e368ef47,Nimbe,Motorcycles & Bicycles,1,0,27
+e10ec77986103679,Cavalcade3,SUVs & Pickups,31,30,25
+6d2e53bdc0867be1,Burrito,Vans & Buses,30,20,25
+72b512241f9bb986,Shifter,Vans & Buses,40,39,24
+fc18bb001eeeab2f,Schafters,Coupes & Sedans,29,29,24
+3907b800d6180fb1,Pmp700,Coupes & Sedans,34,32,23
+afb9906d03f76a66,Minivan,Vans & Buses,22,11,23
+370be17e0b6b7ed5,Sugoi,Coupes & Sedans,27,27,22
+233129ad7f008ccf,Astron,SUVs & Pickups,23,22,21
+45f41128d3e3cce2,Growler,Sports,20,20,21
+503d4b6178ed53ff,Schafter3,Coupes & Sedans,25,25,20
+81c17fd1616d25f4,Akane,Coupes & Sedans,9,9,20
+fd47a5ec186f2e11,Vstr,Coupes & Sedans,27,27,19
+08b52b6b0c6d8f2c,Chavosxs,Coupes & Sedans,26,25,18
+879e06ecbd2569e2,Gresleyxt,SUVs & Pickups,22,22,18
+fe29572e616c25ad,,Unknown,22,19,18
+090032e09079f6fe,Bison1800,SUVs & Pickups,28,28,17
+4baa0f622bbab2ad,Xls,SUVs & Pickups,24,24,17
+f1f7ff01f23fe089,Rumpo,Vans & Buses,24,21,17
+2e5f37f8732e594f,Mule,Industrial & Utility,18,17,17
+40992ee4e6b8203d,Baller8,SUVs & Pickups,21,21,15
+81641535832fbd74,Tiptruck,Industrial & Utility,15,13,15
+585d8e38d55ed8b4,Iota,Industrial & Utility,14,12,14
+2c53994d504cb073,Reclaimer,SUVs & Pickups,32,30,13
+ab8a9425d879b1c4,Montagne,SUVs & Pickups,20,18,12
+321b763d05866bad,Cypher,Coupes & Sedans,17,17,12
+fbe64412fd712ce6,Speedo,Vans & Buses,17,15,12
+910b1f8191b0be04,Jugular,Sports,21,21,11
+449a8943a9da8b26,Mb210,Industrial & Utility,13,12,10
+2e6077a8514a5f6c,,Unknown,11,7,10
+5cc62112f58b4e42,Ragno,Motorcycles & Bicycles,1,0,10
+abc6a0af403d7b74,Zombieb,Motorcycles & Bicycles,1,0,10
+1a57dbc37e9f7092,Greta,Coupes & Sedans,21,21,9
+a01897a6cc17886a,Toros,SUVs & Pickups,10,10,9
+efa16c1fc306c197,Phantom3,Industrial & Utility,5,5,9
+51fe21298ab08763,Lombike,Motorcycles & Bicycles,1,0,9
+e72c86983fef4c16,Lowline,Coupes & Sedans,17,14,8
+f8725d4d916c3935,Montagnepu,SUVs & Pickups,17,16,8
+1e24e10baa8f013a,Forklift,Industrial & Utility,13,6,8
+b1aabbe379e6c06b,Benson,Industrial & Utility,11,10,8
+23c17ee8ed35894a,Drafter,Coupes & Sedans,10,10,8
+7d26acdbd3bcb481,,Unknown,8,5,8
+70d54e4d43616bcb,Bmx,Motorcycles & Bicycles,1,0,8
+9e726dffc8d22dec,Sovereign107,Motorcycles & Bicycles,1,0,8
+49bcb0cd2d5cee43,Coach,Vans & Buses,22,7,7
+0969e976d376e60b,Landstalker2,SUVs & Pickups,21,20,7
+ddef8843112b2f92,Biff,Industrial & Utility,10,10,7
+684a6b97b6b0ac27,Bus2,Vans & Buses,6,3,7
+ab50f48174204e80,Carbonizzare,Sports,5,5,7
+f061c09618df81f2,Comet7,Sports,5,5,7
+c90b5928e300da7f,Cruiser,Motorcycles & Bicycles,1,0,7
+fc6d3606fce5c4b4,,Unknown,1,0,7
+a2d98d0bff75babb,Hauler,Industrial & Utility,8,6,6
+c5d7b9cd1ca9d5de,Digger,Industrial & Utility,8,4,6
+80e3e11fe143afd4,Erode,Motorcycles & Bicycles,1,0,6
+eaa63c6e490a96d5,Granger3600Lx,SUVs & Pickups,16,16,5
+a3ba78a119b73731,Guardiantx2,Industrial & Utility,9,8,5
+a8e5b3b75595f855,Rubble,Industrial & Utility,9,9,5
+d9dfb2a33dcc6cd0,Packer,Industrial & Utility,9,8,5
+253f459366e7dc59,Dibnah,Boats,1,0,5
+59428f74a4ff74e6,Shasa,Boats,1,0,5
+db4399e43a1c19de,Bulldozer,Industrial & Utility,5,3,4
+d9b8ece077b55d68,Grouse,Coupes & Sedans,3,3,4
+eaaf21f38026627d,Coquette,Sports,3,3,4
+132aa45ae110fedb,Torlan,Boats,1,0,4
+1894b0c683e7e218,Squalo,Boats,1,0,4
+460ae9e4bc7992d1,Zion2,Coupes & Sedans,10,9,3
+deac79748cd8cb2c,Contender,SUVs & Pickups,9,9,3
+b237161f01b3a9ad,,Unknown,7,3,3
+c6046e50d9aab079,,Unknown,3,2,3
+e35f4c932b2e9c3f,Windsor2,Coupes & Sedans,3,3,3
+7929be798b1d0469,Calder,Boats,1,0,3
+c6886898e7aae4af,Tribike,Motorcycles & Bicycles,1,0,3
+c82c4abaac7897a2,Bombora,Boats,1,0,3
+81bdc927ee9c8d03,Bison,SUVs & Pickups,5,5,2
+3d4c96a3b2bd14fe,,Unknown,4,4,2
+2c2aed8cdc208c27,Blista2,Coupes & Sedans,2,2,2
+3e06c57806fdecd2,Asterope2,Coupes & Sedans,2,2,2
+96ced66c211414ed,Aleutian,SUVs & Pickups,2,2,2
+96e180fbd7265f71,Yougaxl,Vans & Buses,2,2,2
+c38702a78b32861b,Shuttle,Vans & Buses,2,2,2
+d97cb42a0c5cc67d,Paragon,Coupes & Sedans,2,2,2
+f93024c990fa5bee,Crane,Industrial & Utility,2,2,2
+0d9ca116d9c1b64a,,Unknown,1,0,2
+1d607a69053f1e1d,Seaenchantress,Boats,1,0,2
+303fce14bf767611,Alvinov1,Motorcycles & Bicycles,1,0,2
+9b5ffa9d722ef2d7,Rhode,Boats,1,0,2
+b8a9409bd69c586c,Scorcher,Motorcycles & Bicycles,1,0,2
+ca0d7cd291657c2a,Dinghy,Boats,1,0,2
+fa7e8f53297907dc,Tao,Boats,1,0,2
+5414b212485df7c9,Sandking_4Dr,SUVs & Pickups,6,6,1
+109c27150483cb0f,Dorado,SUVs & Pickups,5,5,1
+72d7bf7ed381ca0c,Dominator9,Muscle,5,5,1
+72ff33cb56cbafcb,Caracara4X4,SUVs & Pickups,2,2,1
+b6d4dcd1e5accbe0,Vitello,Super,2,2,1
+e2db600c92ac9f01,Zorrusso,Super,2,2,1
+00408eadca42bef4,Seacab,Boats,1,0,1
+13be53d008ce965f,Yakuruna,Boats,1,0,1
+21d5061307a28edc,Journey,Vans & Buses,1,1,1
+22e9ae3cd4dc5eff,Seashark,Boats,1,0,1
+3cbd42c50f146e14,Mobilityscooter,Motorcycles & Bicycles,1,1,1
+4788466d317ac90c,Lurepredator,Boats,1,0,1
+482842f930e9cb85,,Unknown,1,1,1
+53a3f4ae497e0c3b,Furia,Super,1,1,1
+5e9e7a5f19dc7a1a,Buccaneer,Muscle,1,1,1
+64c00b97dcd65192,Aphid,Motorcycles & Bicycles,1,0,1
+6b51dde796318472,Chino,Muscle,1,1,1
+736d06980a834213,Carbonrs,Motorcycles & Bicycles,1,0,1
+743d62fabe07d567,Hemming,Boats,1,0,1
+8db3b5e206eaca67,Emperor,Coupes & Sedans,1,1,1
+9694ffec76339500,Youga2,Vans & Buses,1,1,1
+af87f68524660d3c,Skivvy,Boats,1,0,1
+b9b9435df4f32ce5,Declasse500,SUVs & Pickups,1,1,1
+c5dfeb180225a12a,Tempesta (Wrapped),Super,1,1,1
+c7f646cd87f9a2f4,Fcr,Motorcycles & Bicycles,1,0,1
+cece28cc3ed61d3e,Spritz,Vans & Buses,1,1,1
+dfedafe6af0544ca,Jubilee,Coupes & Sedans,1,1,1
+e335f1738a073feb,Telehandler,Industrial & Utility,1,1,1
+e37cf089bdafe9f0,Neon,Sports,1,1,1
+eed924e131e0f119,Speeder700Gt,Boats,1,0,1
+fc18ef4cce88602d,Italirsx,Sports,1,1,1
+fd7543f31248ca3a,Ruiner,Muscle,1,1,1
+096412be222f408b,Feroci,Coupes & Sedans,13,11,0
+1e4c5b339626c217,Gauntlet4,Muscle,8,8,0
+0bc314db3e5ff14f,Sandkingxt,SUVs & Pickups,5,5,0
+f213540d1a44a7f7,Penumbra,Coupes & Sedans,4,4,0
+cad62db35e82d608,Vectre,Coupes & Sedans,2,2,0
+3e6c5cf47eb6609d,Lectro,Motorcycles & Bicycles,1,0,0
+3f0d910b190db6fc,Towtruck,Industrial & Utility,1,1,0
+502184dcceadec47,Manchez,Motorcycles & Bicycles,1,0,0
+56a1339ab42cc155,Azure,Boats,1,0,0
+8ab3b730a31fa764,,Unknown,1,1,0
